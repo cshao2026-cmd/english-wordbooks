@@ -18,7 +18,7 @@
         {
           "term": "Good morning!",
           "phonetic": "[ɡud ˈmɔ:nɪŋ]",
-          "meaning": ""
+          "meaning": "早上好，问候，打招呼"
         },
         {
           "term": "hi",
@@ -38,7 +38,7 @@
         {
           "term": "Good afternoon!",
           "phonetic": "[ɡud ˌɑ:ftəˈnu:n]",
-          "meaning": ""
+          "meaning": "下午好![午后见面时的招呼语]；再见![午后分别时的招呼语]"
         },
         {
           "term": "evening",
@@ -48,7 +48,7 @@
         {
           "term": "Good evening!",
           "phonetic": "[ɡud ˈi:vnɪŋ]",
-          "meaning": ""
+          "meaning": "int. （晚上见面时用语）晚上好"
         },
         {
           "term": "how",
@@ -68,12 +68,12 @@
         {
           "term": "How are you?",
           "phonetic": "[haʊ ɑ: ju:]",
-          "meaning": ""
+          "meaning": "你身体好吗？"
         },
         {
           "term": "I",
           "phonetic": "[aɪ]",
-          "meaning": ""
+          "meaning": "n. 碘元素；英语字母I\npron. 我"
         },
         {
           "term": "am",
@@ -93,22 +93,22 @@
         {
           "term": "OK",
           "phonetic": "[əʊˈkeɪ]",
-          "meaning": ""
+          "meaning": "好的，可以，满意"
         },
         {
           "term": "HB",
           "phonetic": "[eɪtʃ bi:]",
-          "meaning": ""
+          "meaning": "abbr. 厚膛壁身管（Heavy Barrel）\nsymb. (铅笔)硬黑"
         },
         {
           "term": "CD",
           "phonetic": "[ˌsi:ˈdi:]",
-          "meaning": ""
+          "meaning": "abbr. 光盘，激光唱片（Compact Disc）；呼叫设备（Calling Device）；中央地区（Central District）；商务部（Commerce Department）"
         },
         {
           "term": "NBA",
           "phonetic": "[ˌenbi:ˈeɪ]",
-          "meaning": ""
+          "meaning": "abbr. 全美篮球协会（National Basketball Association）"
         },
         {
           "term": "kg",
@@ -118,12 +118,12 @@
         {
           "term": "P",
           "phonetic": "[pi:]",
-          "meaning": ""
+          "meaning": "symb. 磷（phosphorus）\nn. 字母P\nabbr. 人员（personnel）；停车场（parking）"
         },
         {
           "term": "S",
           "phonetic": "[es]",
-          "meaning": ""
+          "meaning": "n. 字母s，英语字母中第十九个字母\nabbr. 南，南方（south）"
         },
         {
           "term": "M",
@@ -138,7 +138,7 @@
         {
           "term": "UFO",
           "phonetic": "[ˌju:efˈəʊ]",
-          "meaning": ""
+          "meaning": "abbr. 不明飞行物（Unidentified Flying Object）"
         },
         {
           "term": "CCTV",
@@ -153,7 +153,7 @@
         {
           "term": "Bob",
           "phonetic": "[bɒb]",
-          "meaning": ""
+          "meaning": "v.上下或来回的动,剪短(头发)n.振动,短发,振子锤 Bob 鲍勃(男子名)"
         },
         {
           "term": "Cindy",
@@ -163,7 +163,7 @@
         {
           "term": "Dale",
           "phonetic": "[deɪl]",
-          "meaning": ""
+          "meaning": "n.宽谷,溪谷"
         },
         {
           "term": "Eric",
@@ -173,12 +173,12 @@
         {
           "term": "Frank",
           "phonetic": "[fræŋk]",
-          "meaning": ""
+          "meaning": "n. 免费邮寄特权\nadj. 坦白的，直率的；老实的\nvt. 免费邮寄"
         },
         {
           "term": "Grace",
           "phonetic": "[ɡreɪs]",
-          "meaning": ""
+          "meaning": "n. 优雅；恩惠；魅力；慈悲\nvt. 使优美"
         },
         {
           "term": "Helen",
@@ -213,12 +213,12 @@
         {
           "term": "English",
           "phonetic": "[ˈɪŋɡlɪʃ]",
-          "meaning": ""
+          "meaning": "n. 英语；英国人；英文；英格兰人\nadj. 英国人的；英国的；英文的\nvt. 把…译成英语"
         },
         {
           "term": "in English",
           "phonetic": "[ɪn ˈɪŋɡlɪʃ]",
-          "meaning": ""
+          "meaning": "用英语；用英语说；用英语表达"
         },
         {
           "term": "that",
@@ -413,7 +413,7 @@
         {
           "term": "Ms.",
           "phonetic": "[mɪz]",
-          "meaning": ""
+          "meaning": "女士，小姐"
         },
         {
           "term": "his",
@@ -518,12 +518,12 @@
         {
           "term": "telephone number",
           "phonetic": "[ˈtelɪfəʊn ˈnʌmbə]",
-          "meaning": ""
+          "meaning": "n. 电话号码"
         },
         {
           "term": "phone number",
           "phonetic": "[fəʊn ˈnʌmbə]",
-          "meaning": ""
+          "meaning": "电话号码；联络电话；联系电话"
         },
         {
           "term": "first",
@@ -533,7 +533,7 @@
         {
           "term": "first name",
           "phonetic": "[fɜ:st neɪm]",
-          "meaning": ""
+          "meaning": "n. 名字"
         },
         {
           "term": "last",
@@ -543,7 +543,7 @@
         {
           "term": "last name",
           "phonetic": "[lɑ:st neɪm]",
-          "meaning": ""
+          "meaning": "n. 姓"
         },
         {
           "term": "friend",
@@ -553,7 +553,7 @@
         {
           "term": "China",
           "phonetic": "[ˈtʃaɪnə]",
-          "meaning": ""
+          "meaning": "中国，中华人民共和国"
         },
         {
           "term": "middle",
@@ -568,7 +568,7 @@
         {
           "term": "middle school",
           "phonetic": "[ˈmɪdl sku:l]",
-          "meaning": ""
+          "meaning": "n. 初中；（英国为 9 到 13 岁儿童所设的）中间学校"
         },
         {
           "term": "Gina",
@@ -583,7 +583,7 @@
         {
           "term": "Brown",
           "phonetic": "[braʊn]",
-          "meaning": ""
+          "meaning": "n.褐色adj.褐色的,棕色的v.(使)成褐色,晒黑"
         },
         {
           "term": "Alan",
@@ -593,17 +593,17 @@
         {
           "term": "Tom",
           "phonetic": "[tɒm]",
-          "meaning": ""
+          "meaning": "n. 汤姆（男子名）"
         },
         {
           "term": "Mike",
           "phonetic": "[maɪk]",
-          "meaning": ""
+          "meaning": "n.麦克风,微克 Mike 迈克(男子名)"
         },
         {
           "term": "Jack",
           "phonetic": "[dʒæk]",
-          "meaning": ""
+          "meaning": "n. 千斤顶；[电] 插座；男人\nadj. 雄的\nvt. 增加；提醒；抬起；用千斤顶顶起某物"
         },
         {
           "term": "Mary",
@@ -613,7 +613,7 @@
         {
           "term": "Miller",
           "phonetic": "[ˈmɪlə]",
-          "meaning": ""
+          "meaning": "n.磨房主,面粉厂主,碾磨工,铣工,[昆]蛾"
         },
         {
           "term": "Linda",
@@ -623,17 +623,17 @@
         {
           "term": "Jane",
           "phonetic": "[dʒeɪn]",
-          "meaning": ""
+          "meaning": "n. 简（女子名）"
         },
         {
           "term": "Green",
           "phonetic": "[ɡri:n]",
-          "meaning": ""
+          "meaning": "n.绿色,绿色颜料,绿色物品adj.绿色的,未成熟的,新鲜的,精力旺盛的,无经验的,青春的"
         },
         {
           "term": "Smith",
           "phonetic": "[smɪθ]",
-          "meaning": ""
+          "meaning": "n. 史密斯（男子姓氏）"
         }
       ]
     },
@@ -753,7 +753,7 @@
         {
           "term": "mom",
           "phonetic": "[mɒm]",
-          "meaning": ""
+          "meaning": "母亲，妈妈，妈妈（妻子）"
         },
         {
           "term": "mum",
@@ -818,7 +818,7 @@
         {
           "term": "Sally",
           "phonetic": "[ˈsælɪ]",
-          "meaning": ""
+          "meaning": "n. 突围；[军] 出击；（感情等）迸发；俏皮话；远足\nvt. 突围；出发；动身，外出"
         },
         {
           "term": "Kate",
@@ -858,7 +858,7 @@
         {
           "term": "pencil box",
           "phonetic": "[ˈpensl bɒks]",
-          "meaning": ""
+          "meaning": "铅笔盒，文具盒"
         },
         {
           "term": "schoolbag",
@@ -893,7 +893,7 @@
         {
           "term": "excuse me",
           "phonetic": "[ɪksˈkju:z mi:]",
-          "meaning": ""
+          "meaning": "un. 请原谅；对不起"
         },
         {
           "term": "thank",
@@ -913,7 +913,7 @@
         {
           "term": "What about ...?",
           "phonetic": "[wɒt əˈbaʊt]",
-          "meaning": ""
+          "meaning": "un. 不；…怎样"
         },
         {
           "term": "yours",
@@ -943,7 +943,7 @@
         {
           "term": "You're welcome.",
           "phonetic": "[ju ɑ:r ˈwelkəm]",
-          "meaning": ""
+          "meaning": "不客气，乐意效劳"
         },
         {
           "term": "baseball",
@@ -968,7 +968,7 @@
         {
           "term": "ID card",
           "phonetic": "[ˌaɪˈdi: kɑ:d]",
-          "meaning": ""
+          "meaning": "n. 身份证"
         },
         {
           "term": "notebook",
@@ -1003,7 +1003,7 @@
         {
           "term": "ask ... for ...",
           "phonetic": "[ɑ:sk fər]",
-          "meaning": ""
+          "meaning": "na. 要(价)；来找"
         },
         {
           "term": "find",
@@ -1023,7 +1023,7 @@
         {
           "term": "e-mail",
           "phonetic": "[ˈi:meɪl]",
-          "meaning": ""
+          "meaning": "n. 电子邮件\nv. 给…发电子邮件"
         },
         {
           "term": "at",
@@ -1053,7 +1053,7 @@
         {
           "term": "a set of",
           "phonetic": "[eɪ set ɒv]",
-          "meaning": ""
+          "meaning": "det. 一套；一副"
         },
         {
           "term": "Anna",
@@ -1063,7 +1063,7 @@
         {
           "term": "John",
           "phonetic": "[dʒɒn]",
-          "meaning": ""
+          "meaning": "n.约翰"
         },
         {
           "term": "David",
@@ -1123,7 +1123,7 @@
         {
           "term": "come on",
           "phonetic": "[ˈkʌmˌɒn]",
-          "meaning": ""
+          "meaning": "na. (演员)出台；进行(很好)；(暴风雨等)起；(病,苦痛等)加深"
         },
         {
           "term": "desk",
@@ -1203,7 +1203,7 @@
         {
           "term": "model plane",
           "phonetic": "[ˈmɒdəl pleɪn]",
-          "meaning": ""
+          "meaning": "模型飞机；飞机模型；一架飞机模型"
         },
         {
           "term": "tidy",
@@ -1263,7 +1263,7 @@
         {
           "term": "ping-pong",
           "phonetic": "[ˈpɪŋpɒŋ]",
-          "meaning": ""
+          "meaning": "乒乓球，乒乓球运动"
         },
         {
           "term": "bat",
@@ -1308,12 +1308,12 @@
         {
           "term": "let's",
           "phonetic": "[lets]",
-          "meaning": ""
+          "meaning": "让我们，咱们，咱们一起"
         },
         {
           "term": "let us",
           "phonetic": "[let ʌs]",
-          "meaning": ""
+          "meaning": "让我们；让我们自己；让我们一起"
         },
         {
           "term": "go",
@@ -1378,7 +1378,7 @@
         {
           "term": "relaxing",
           "phonetic": "[rɪˈlæksɪŋ]",
-          "meaning": ""
+          "meaning": "v. 放松；休息（relax的ing形式）；缓和；松懈\nadj. 令人轻松的"
         },
         {
           "term": "watch",
@@ -1388,7 +1388,7 @@
         {
           "term": "TV",
           "phonetic": "[ˌti:ˈvi:]",
-          "meaning": ""
+          "meaning": "abbr. 电视（television）"
         },
         {
           "term": "television",
@@ -1398,7 +1398,7 @@
         {
           "term": "watch TV",
           "phonetic": "[wɒtʃ ˌti:ˈvi:]",
-          "meaning": ""
+          "meaning": "v. 看电视"
         },
         {
           "term": "same",
@@ -1458,7 +1458,7 @@
         {
           "term": "Bill",
           "phonetic": "[bɪl]",
-          "meaning": ""
+          "meaning": "n. [法] 法案；广告；账单；[金融] 票据；钞票；清单\nvt. 宣布；开账单；用海报宣传"
         }
       ]
     },
@@ -1483,7 +1483,7 @@
         {
           "term": "ice-cream",
           "phonetic": "[ˈaɪskri:m]",
-          "meaning": ""
+          "meaning": "冰淇淋，冷饮，甜品"
         },
         {
           "term": "salad",
@@ -1528,7 +1528,7 @@
         {
           "term": "think about",
           "phonetic": "[θɪŋk əˈbaʊt]",
-          "meaning": ""
+          "meaning": "un. 思考；探讨；为…费心思；想像"
         },
         {
           "term": "food",
@@ -1543,7 +1543,7 @@
         {
           "term": "How about ...?",
           "phonetic": "[haʊ əˈbaʊt]",
-          "meaning": ""
+          "meaning": "提议，建议，询问意见"
         },
         {
           "term": "burger",
@@ -1678,7 +1678,7 @@
         {
           "term": "How much ...?",
           "phonetic": "[haʊ mʌtʃ]",
-          "meaning": ""
+          "meaning": "conj. 多少"
         },
         {
           "term": "sock",
@@ -1688,7 +1688,7 @@
         {
           "term": "T-shirt",
           "phonetic": "[ˈti:ˌʃɜ:t]",
-          "meaning": ""
+          "meaning": "n. 短袖圆领汗衫"
         },
         {
           "term": "shorts",
@@ -1778,7 +1778,7 @@
         {
           "term": "Here you are.",
           "phonetic": "[hɪə ju: ɑ:]",
-          "meaning": ""
+          "meaning": "给你，这是"
         },
         {
           "term": "ten",
@@ -1823,7 +1823,7 @@
         {
           "term": "Mr.",
           "phonetic": "[ˈmɪstə]",
-          "meaning": ""
+          "meaning": "abbr. 先生（Mister）"
         },
         {
           "term": "clothes",
@@ -1873,7 +1873,7 @@
         {
           "term": "a pair of",
           "phonetic": "[ə peə ɒv]",
-          "meaning": ""
+          "meaning": "det. 一双"
         },
         {
           "term": "now",
