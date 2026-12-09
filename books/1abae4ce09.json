@@ -8,27 +8,27 @@
         {
           "term": "Hello!",
           "phonetic": "[həˈləʊ]",
-          "meaning": ""
+          "meaning": "int.喂,哈罗"
         },
         {
           "term": "Good morning.",
           "phonetic": "[ɡud ˈmɔ:nɪŋ]",
-          "meaning": ""
+          "meaning": "早上好，问候，打招呼"
         },
         {
           "term": "Miss",
           "phonetic": "[mɪs]",
-          "meaning": ""
+          "meaning": "n. 女士，小姐，年轻未婚女子\nvt. 错过，想念，缺（勤）"
         },
         {
           "term": "Hi.",
           "phonetic": "[haɪ]",
-          "meaning": ""
+          "meaning": "int.嗨!(引人注意时的喊声,打招呼)"
         },
         {
           "term": "Good afternoon.",
           "phonetic": "[ɡud ˌɑ:ftəˈnu:n]",
-          "meaning": ""
+          "meaning": "下午好![午后见面时的招呼语]；再见![午后分别时的招呼语]"
         },
         {
           "term": "class",
@@ -38,17 +38,17 @@
         {
           "term": "I",
           "phonetic": "[aɪ]",
-          "meaning": ""
+          "meaning": "n. 碘元素；英语字母I\npron. 我"
         },
         {
           "term": "I'm",
           "phonetic": "[aɪm]",
-          "meaning": ""
+          "meaning": "abbr. 我是（缩写）"
         },
         {
           "term": "I am",
           "phonetic": "[aɪ əm]",
-          "meaning": ""
+          "meaning": "我是；这就是我；唯我是问"
         }
       ]
     },
@@ -88,7 +88,7 @@
         {
           "term": "Goodbye.",
           "phonetic": "[ˌɡudˈbaɪ]",
-          "meaning": ""
+          "meaning": "int.再见"
         }
       ]
     },
@@ -113,7 +113,7 @@
         {
           "term": "she's",
           "phonetic": "[ʃi:z]",
-          "meaning": ""
+          "meaning": "abbr. 她是（she is）；她有（she has）"
         },
         {
           "term": "she is",
@@ -128,12 +128,12 @@
         {
           "term": "he's",
           "phonetic": "[hi:z]",
-          "meaning": ""
+          "meaning": "abbr. 他是（he is）；他有（he has）"
         },
         {
           "term": "he is",
           "phonetic": "[hi: ɪz]",
-          "meaning": ""
+          "meaning": "他是；他比我大两岁；通常为形容词"
         },
         {
           "term": "too",
@@ -198,7 +198,7 @@
         {
           "term": "Good evening.",
           "phonetic": "[ɡud ˈi:vnɪŋ]",
-          "meaning": ""
+          "meaning": "int. （晚上见面时用语）晚上好"
         }
       ]
     },
@@ -208,12 +208,12 @@
         {
           "term": "look at",
           "phonetic": "[lʊk æt]",
-          "meaning": ""
+          "meaning": "看，观察，注视"
         },
         {
           "term": "T-shirt",
           "phonetic": "[ˈti:ˌʃɜ:t]",
-          "meaning": ""
+          "meaning": "n. 短袖圆领汗衫"
         },
         {
           "term": "it",
@@ -223,12 +223,12 @@
         {
           "term": "it's",
           "phonetic": "[ɪts]",
-          "meaning": ""
+          "meaning": "abbr. 它的（it has）；它是（it is）"
         },
         {
           "term": "it is",
           "phonetic": "[ɪt ɪz]",
-          "meaning": ""
+          "meaning": "它是；是的；这是"
         },
         {
           "term": "nice",
@@ -348,7 +348,7 @@
         {
           "term": "Yes, please.",
           "phonetic": "[jes pli:z]",
-          "meaning": ""
+          "meaning": "是的；是的谢谢；那就麻烦你了"
         },
         {
           "term": "or",
@@ -373,7 +373,7 @@
         {
           "term": "Nice to meet you.",
           "phonetic": "[naɪs tu: mi:t ju:]]",
-          "meaning": ""
+          "meaning": "很高兴见到你；很高兴认识你；见到你很高兴"
         },
         {
           "term": "No, thank you.",
@@ -383,7 +383,7 @@
         {
           "term": "What about ...?",
           "phonetic": "[wɒt əˈbaʊt]",
-          "meaning": ""
+          "meaning": "un. 不；…怎样"
         },
         {
           "term": "cake",
@@ -393,7 +393,7 @@
         {
           "term": "ice cream",
           "phonetic": "[aɪs kri:m]",
-          "meaning": ""
+          "meaning": "冰淇淋，冷饮，甜品"
         },
         {
           "term": "sweet",
@@ -403,7 +403,7 @@
         {
           "term": "hot dog",
           "phonetic": "[hɒt dɒɡ]",
-          "meaning": ""
+          "meaning": "n. 热狗（香肠面包）；（滑雪、滑雪板运动或冲浪的）灵巧动作表演者\nadj. 〈美俚〉极好的"
         },
         {
           "term": "look",
@@ -418,12 +418,12 @@
         {
           "term": "what's",
           "phonetic": "[wɒts]",
-          "meaning": ""
+          "meaning": "…是什么（等于what is）；…有什么（等于what has）"
         },
         {
           "term": "what is",
           "phonetic": "[wɒt ɪz]",
-          "meaning": ""
+          "meaning": "[计] whatis命令"
         }
       ]
     },
@@ -433,7 +433,7 @@
         {
           "term": "Happy New Year!",
           "phonetic": "[ˈhæpɪ nju: jɪə(r)]",
-          "meaning": ""
+          "meaning": "新年快乐!恭贺新喜!"
         },
         {
           "term": "uncle",
@@ -468,7 +468,7 @@
         {
           "term": "CD",
           "phonetic": "[ˌsi:ˈdi:]",
-          "meaning": ""
+          "meaning": "abbr. 光盘，激光唱片（Compact Disc）；呼叫设备（Calling Device）；中央地区（Central District）；商务部（Commerce Department）"
         },
         {
           "term": "car",
@@ -478,12 +478,12 @@
         {
           "term": "Happy Birthday!",
           "phonetic": "[ˈhæpɪ ˈbɜ:θdeɪ]",
-          "meaning": ""
+          "meaning": "un. 生日快乐"
         },
         {
           "term": "toy",
           "phonetic": "[tɒɪ]",
-          "meaning": ""
+          "meaning": "玩具，玩具般，玩具性"
         },
         {
           "term": "ah",
