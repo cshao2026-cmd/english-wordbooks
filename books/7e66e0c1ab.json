@@ -23,7 +23,7 @@
         {
           "term": "Hello!",
           "phonetic": "[həˈləʊ]",
-          "meaning": ""
+          "meaning": "int.喂,哈罗"
         },
         {
           "term": "my",
@@ -68,7 +68,7 @@
         {
           "term": "Hi!",
           "phonetic": "[haɪ]",
-          "meaning": ""
+          "meaning": "int.嗨!(引人注意时的喊声,打招呼)"
         },
         {
           "term": "and",
@@ -83,7 +83,7 @@
         {
           "term": "Nice to meet you.",
           "phonetic": "[naɪs tu: mi:t ju:]]",
-          "meaning": ""
+          "meaning": "很高兴见到你；很高兴认识你；见到你很高兴"
         },
         {
           "term": "friend",
@@ -98,7 +98,7 @@
         {
           "term": "Mrs.",
           "phonetic": "[ˈmɪsɪz]",
-          "meaning": ""
+          "meaning": "n. 先生"
         }
       ]
     },
@@ -118,7 +118,7 @@
         {
           "term": "Yes",
           "phonetic": "[jes]",
-          "meaning": ""
+          "meaning": "adv.n.是"
         },
         {
           "term": "it",
@@ -128,7 +128,7 @@
         {
           "term": "No",
           "phonetic": "[nəʊ]",
-          "meaning": ""
+          "meaning": "adv. 不\nadj. 没有；不是\nn. 不；否决票\nabbr. 数字（number）；元素锘（nobelium）的符号"
         },
         {
           "term": "not",
@@ -138,17 +138,17 @@
         {
           "term": "Whose?",
           "phonetic": "[hu:z]",
-          "meaning": ""
+          "meaning": "pron.谁的,那(些)人的"
         },
         {
           "term": "it's",
           "phonetic": "[ɪts]",
-          "meaning": ""
+          "meaning": "abbr. 它的（it has）；它是（it is）"
         },
         {
           "term": "isn't",
           "phonetic": "[ˈɪznt]",
-          "meaning": ""
+          "meaning": "不是（等于is not）"
         },
         {
           "term": "pencil",
@@ -193,12 +193,12 @@
         {
           "term": "What?",
           "phonetic": "[wɒt]",
-          "meaning": ""
+          "meaning": "pron.什么int.怎么,多么adj.什么adv.到什么程度,在哪一方面n.本质,实质,要素"
         },
         {
           "term": "Hey!",
           "phonetic": "[heɪ]",
-          "meaning": ""
+          "meaning": "n. 干草（等于hay）\nint. 喂！（引起注意等）；你好！（表示问候）"
         },
         {
           "term": "good",
@@ -228,7 +228,7 @@
         {
           "term": "OK",
           "phonetic": "[əʊˈkeɪ]",
-          "meaning": ""
+          "meaning": "adj. 好的；不错的\nadv. 行；很好\nint. 好；可以\nvt. 对…表示同意\nn. 同意"
         },
         {
           "term": "now",
@@ -358,7 +358,7 @@
         {
           "term": "Who?",
           "phonetic": "[hu:]",
-          "meaning": ""
+          "meaning": "pron.谁,那...的(人)  世界卫生组织 WHO(the World Health Organization)"
         },
         {
           "term": "boy",
@@ -368,7 +368,7 @@
         {
           "term": "Which?",
           "phonetic": "[wɪtʃ]",
-          "meaning": ""
+          "meaning": "pron.哪个,哪几个,...的,...那个adj.哪个"
         },
         {
           "term": "on",
@@ -388,7 +388,7 @@
         {
           "term": "Mr.",
           "phonetic": "[ˈmɪstə]",
-          "meaning": ""
+          "meaning": "n. 先生"
         },
         {
           "term": "he",
@@ -428,7 +428,7 @@
         {
           "term": "look at",
           "phonetic": "[lʊk æt]",
-          "meaning": ""
+          "meaning": "na. 看；考虑"
         },
         {
           "term": "young",
@@ -453,7 +453,7 @@
         {
           "term": "Oh!",
           "phonetic": "[əʊ]",
-          "meaning": ""
+          "meaning": "int. 哦；哎呀（表示惊讶或恐惧等）"
         },
         {
           "term": "cousin",
@@ -538,17 +538,17 @@
         {
           "term": "How?",
           "phonetic": "[haʊ]",
-          "meaning": ""
+          "meaning": "adv.(指方式,方法,健康状况等)怎样,(指范围,程度,数量,价值)多少,多么n.方式(或方法)"
         },
         {
           "term": "How are you?",
           "phonetic": "[haʊ ɑ: ju:]",
-          "meaning": ""
+          "meaning": "你身体好吗？"
         },
         {
           "term": "I",
           "phonetic": "[aɪ]",
-          "meaning": ""
+          "meaning": "n. 碘元素；英语字母I\npron. 我"
         },
         {
           "term": "am",
@@ -613,7 +613,7 @@
         {
           "term": "What about?",
           "phonetic": "[hwɔt əˈbaʊt]",
-          "meaning": ""
+          "meaning": "un. 不；…怎样"
         },
         {
           "term": "doctor",
@@ -763,7 +763,7 @@
         {
           "term": "Thank you!",
           "phonetic": "[θæŋk ju:]",
-          "meaning": ""
+          "meaning": "int. （表示感激）谢谢你；（接受好意）好；（婉言谢绝）不用了\nn. 感谢；谢意；酬谢；谢辞"
         },
         {
           "term": "for",
@@ -833,7 +833,7 @@
         {
           "term": "over there",
           "phonetic": "[ˈəʊvə ðeə]",
-          "meaning": ""
+          "meaning": "na. 在那边；〔美国〕在欧洲；〔大战用语〕在战地"
         },
         {
           "term": "tall",
@@ -848,7 +848,7 @@
         {
           "term": "Where?",
           "phonetic": "[weə(r)]",
-          "meaning": ""
+          "meaning": "adv.什么地方,在哪里,...的(地方)"
         },
         {
           "term": "from",
@@ -858,17 +858,17 @@
         {
           "term": "English",
           "phonetic": "[ˈɪŋɡlɪʃ]",
-          "meaning": ""
+          "meaning": "n. 英语；英国人；英文；英格兰人\nadj. 英国人的；英国的；英文的\nvt. 把…译成英语"
         },
         {
           "term": "American",
           "phonetic": "[əˈmerɪkən]",
-          "meaning": ""
+          "meaning": "n. 美国人，美洲人；美国英语\nadj. 美国的，美洲的；地道美国式的"
         },
         {
           "term": "Washington",
           "phonetic": "[ˈwɒʃɪŋtən]",
-          "meaning": ""
+          "meaning": "n. 华盛顿（美国州名，美国城市名，美国第一任总统，姓氏）"
         },
         {
           "term": "here",
@@ -908,7 +908,7 @@
         {
           "term": "London",
           "phonetic": "[ˈlʌndən]",
-          "meaning": ""
+          "meaning": "n. 伦敦"
         },
         {
           "term": "nationality",
@@ -923,7 +923,7 @@
         {
           "term": "describe",
           "phonetic": "[dɪsˈkraɪb]",
-          "meaning": ""
+          "meaning": "vt. 描述，形容；描绘"
         },
         {
           "term": "short",
@@ -933,12 +933,12 @@
         {
           "term": "Chinese",
           "phonetic": "[tʃaɪˈni:z]",
-          "meaning": ""
+          "meaning": "n. 中文，汉语；中国人\nadj. 中国的，中国人的；中国话的"
         },
         {
           "term": "French",
           "phonetic": "[frentʃ]",
-          "meaning": ""
+          "meaning": "n. 法国人；法语\nadj. 法国的；法语的；法国人的"
         },
         {
           "term": "fat",
@@ -963,7 +963,7 @@
         {
           "term": "Mum",
           "phonetic": "[mʌm]",
-          "meaning": ""
+          "meaning": "n.[植](=chrysanthemum)菊花,沉默adj.沉默的vi.演哑剧int.别说话!"
         },
         {
           "term": "one",
@@ -1003,12 +1003,12 @@
         {
           "term": "Here you are.",
           "phonetic": "[hɪə ju: ɑ:]",
-          "meaning": ""
+          "meaning": "un. 给你"
         },
         {
           "term": "pencil-case",
           "phonetic": "[ˈpensl keɪs]",
-          "meaning": ""
+          "meaning": "n. 铅笔盒"
         },
         {
           "term": "thing",
@@ -1033,12 +1033,12 @@
         {
           "term": "Thanks!",
           "phonetic": "[θæŋks]",
-          "meaning": ""
+          "meaning": "n.感谢;int.谢谢"
         },
         {
           "term": "Dad",
           "phonetic": "[dæd]",
-          "meaning": ""
+          "meaning": "n.爸爸,爹爹"
         }
       ]
     },
@@ -1153,7 +1153,7 @@
         {
           "term": "wake up",
           "phonetic": "[weɪk ʌp]",
-          "meaning": ""
+          "meaning": "na. 同“wake”；叫醒；醒来；振作起来"
         },
         {
           "term": "listen",
@@ -1173,7 +1173,7 @@
         {
           "term": "living-room",
           "phonetic": "[ˈlɪvɪŋ ru:m]",
-          "meaning": ""
+          "meaning": "n. 起居室；客厅"
         },
         {
           "term": "burglar",
@@ -1183,7 +1183,7 @@
         {
           "term": "Nonsense!",
           "phonetic": "[ˈnɒnsəns]",
-          "meaning": ""
+          "meaning": "n. 胡说；废话\nadj. 荒谬的\nint. 胡说！"
         },
         {
           "term": "kitchen",
@@ -1198,12 +1198,12 @@
         {
           "term": "Here it is.",
           "phonetic": "[hɪə ɪt ɪz]",
-          "meaning": ""
+          "meaning": "这就是那件东西"
         },
         {
           "term": "Be careful!",
           "phonetic": "[bi: ˈkeəful]",
-          "meaning": ""
+          "meaning": "小心；当心；注意"
         },
         {
           "term": "someone",
@@ -1308,7 +1308,7 @@
         {
           "term": "Here are",
           "phonetic": "[hɪə ɑ:]",
-          "meaning": ""
+          "meaning": "这些是；这里是；有一些"
         },
         {
           "term": "pyjamas",
@@ -1333,7 +1333,7 @@
         {
           "term": "a bit",
           "phonetic": "[ə bɪt]",
-          "meaning": ""
+          "meaning": "na. 有点儿〔作副词用〕"
         },
         {
           "term": "shirt",
@@ -1348,7 +1348,7 @@
         {
           "term": "washing machine",
           "phonetic": "[ˈwɒʃɪŋ məˈʃi:n]",
-          "meaning": ""
+          "meaning": "n. 洗衣机"
         },
         {
           "term": "lovely",
@@ -1373,7 +1373,7 @@
         {
           "term": "cat",
           "phonetic": "[kæt]",
-          "meaning": ""
+          "meaning": "n. 猫，猫科动物"
         },
         {
           "term": "sock",
@@ -1393,7 +1393,7 @@
         {
           "term": "hurry up",
           "phonetic": "[ˈhʌrɪ ʌp]",
-          "meaning": ""
+          "meaning": "na. 催促；赶快"
         },
         {
           "term": "bus",
@@ -1403,12 +1403,12 @@
         {
           "term": "Wait a minute!",
           "phonetic": "[weɪt ə ˈmɪnɪt]",
-          "meaning": ""
+          "meaning": "稍等，等一下，暂停"
         },
         {
           "term": "Come on!",
           "phonetic": "[kʌm ɒn]",
-          "meaning": ""
+          "meaning": "na. (演员)出台；进行(很好)；(暴风雨等)起；(病,苦痛等)加深"
         },
         {
           "term": "full",
@@ -1418,7 +1418,7 @@
         {
           "term": "Oh, dear!",
           "phonetic": "[əʊ dɪə]",
-          "meaning": ""
+          "meaning": "哎呀；天呐；天啊"
         },
         {
           "term": "school",
@@ -1428,12 +1428,12 @@
         {
           "term": "of course",
           "phonetic": "[ɒv kɔ:s]",
-          "meaning": ""
+          "meaning": "na. 当然"
         },
         {
           "term": "Gee!",
           "phonetic": "[dʒi:]",
-          "meaning": ""
+          "meaning": "n.字母Gint.(驾驭马牛等的吆喝声)向右!,前进!快!,惊讶时所发声音v.(使)向右转n.<美俚>一千美元"
         },
         {
           "term": "people",
@@ -1443,12 +1443,12 @@
         {
           "term": "Never mind!",
           "phonetic": "[ˈnevə maɪnd]",
-          "meaning": ""
+          "meaning": "un. 没关系；不要紧；开诚布公地谈"
         },
         {
           "term": "Mom",
           "phonetic": "[mɒm]",
-          "meaning": ""
+          "meaning": "n. 妈妈"
         },
         {
           "term": "empty",
@@ -1503,7 +1503,7 @@
         {
           "term": "um ...",
           "phonetic": "[ʌm]",
-          "meaning": ""
+          "meaning": "int. 嗯（表示迟疑）"
         },
         {
           "term": "colourful",
@@ -1523,7 +1523,7 @@
         {
           "term": "all right",
           "phonetic": "[ɔ:l raɪt]",
-          "meaning": ""
+          "meaning": "adj. 可接受（的）；满意（的）；安全健康（的）；平安无恙（的）\nint. 是不是；（表示同意）好；没什么；（引起注意）哎"
         },
         {
           "term": "part",
@@ -1548,7 +1548,7 @@
         {
           "term": "Daddy",
           "phonetic": "[ˈdædɪ]",
-          "meaning": ""
+          "meaning": "n. 爸爸"
         },
         {
           "term": "show",
@@ -1653,7 +1653,7 @@
         {
           "term": "office worker",
           "phonetic": "[ˈɔfis ˈwə:kə]",
-          "meaning": ""
+          "meaning": "办公室人员，职员，工作者"
         }
       ]
     },
@@ -1678,12 +1678,12 @@
         {
           "term": "What time is it?",
           "phonetic": "[wɒt taɪm ɪz ɪt]",
-          "meaning": ""
+          "meaning": "na. 现在几点钟?"
         },
         {
           "term": "o'clock",
           "phonetic": "[əˈklɒk]",
-          "meaning": ""
+          "meaning": "abbr. …点钟（等于of the clock）"
         },
         {
           "term": "kid",
@@ -1693,7 +1693,7 @@
         {
           "term": "in a hurry",
           "phonetic": "[ɪn ə ˈhʌrɪ]",
-          "meaning": ""
+          "meaning": "na. 匆忙；〈口〉容易地；急于要；〔口语〕愿意地"
         },
         {
           "term": "late for school",
@@ -1703,7 +1703,7 @@
         {
           "term": "You're welcome.",
           "phonetic": "[ju ɑ:r ˈwelkəm]",
-          "meaning": ""
+          "meaning": "不客气；别客气；不用谢"
         },
         {
           "term": "call",
@@ -1718,17 +1718,17 @@
         {
           "term": "let's",
           "phonetic": "[lets]",
-          "meaning": ""
+          "meaning": "让我们（let us的简写）"
         },
         {
           "term": "Wow!",
           "phonetic": "[waʊ]",
-          "meaning": ""
+          "meaning": "n.叫声,<美俚>哄动一时的人物vi.发出叫声vt.使叫绝"
         },
         {
           "term": "What!",
           "phonetic": "[wɒt]",
-          "meaning": ""
+          "meaning": "pron.什么int.怎么,多么adj.什么adv.到什么程度,在哪一方面n.本质,实质,要素"
         },
         {
           "term": "speed",
@@ -1798,7 +1798,7 @@
         {
           "term": "can't",
           "phonetic": "[kɑ:nt]",
-          "meaning": ""
+          "meaning": "abbr. 不能（can not）"
         },
         {
           "term": "bring",
@@ -1858,7 +1858,7 @@
         {
           "term": "in front of",
           "phonetic": "[ɪn frʌnt ɒv]",
-          "meaning": ""
+          "meaning": "na. 在…的前面"
         },
         {
           "term": "behind",
@@ -1928,7 +1928,7 @@
         {
           "term": "How many?",
           "phonetic": "[hau ˈmenɪ]",
-          "meaning": ""
+          "meaning": "na. 多少"
         },
         {
           "term": "player",
