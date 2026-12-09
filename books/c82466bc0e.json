@@ -28,7 +28,7 @@
         {
           "term": "Ms",
           "phonetic": "[mɪz]",
-          "meaning": ""
+          "meaning": "女士，小姐"
         },
         {
           "term": "hello",
@@ -68,12 +68,12 @@
         {
           "term": "Mr",
           "phonetic": "[ˈmɪstə]",
-          "meaning": ""
+          "meaning": "abbr. 先生（Mister）"
         },
         {
           "term": "Miss",
           "phonetic": "[mɪs]",
-          "meaning": ""
+          "meaning": "n. 女士，小姐，年轻未婚女子\nvt. 错过，想念，缺（勤）"
         }
       ]
     },
@@ -98,7 +98,7 @@
         {
           "term": "How are you?",
           "phonetic": "[haʊ ɑ: ju:]",
-          "meaning": ""
+          "meaning": "你身体好吗？"
         },
         {
           "term": "fine",
@@ -133,7 +133,7 @@
         {
           "term": "I",
           "phonetic": "[aɪ]",
-          "meaning": ""
+          "meaning": "n. 碘元素；英语字母I\npron. 我"
         },
         {
           "term": "am",
@@ -143,12 +143,12 @@
         {
           "term": "I'm",
           "phonetic": "[aɪm]",
-          "meaning": ""
+          "meaning": "abbr. 我是（缩写）"
         },
         {
           "term": "I am",
           "phonetic": "[aɪ əm]",
-          "meaning": ""
+          "meaning": "我是；这就是我；唯我是问"
         },
         {
           "term": "what",
@@ -163,12 +163,12 @@
         {
           "term": "what's",
           "phonetic": "[wɒts]",
-          "meaning": ""
+          "meaning": "…是什么（等于what is）；…有什么（等于what has）"
         },
         {
           "term": "what is",
           "phonetic": "[wɒt ɪz]",
-          "meaning": ""
+          "meaning": "[计] whatis命令"
         },
         {
           "term": "your",
@@ -198,12 +198,12 @@
         {
           "term": "let's",
           "phonetic": "[lets]",
-          "meaning": ""
+          "meaning": "让我们，咱们，咱们一起"
         },
         {
           "term": "let us",
           "phonetic": "[let ʌs]",
-          "meaning": ""
+          "meaning": "让我们；让我们自己；让我们一起"
         },
         {
           "term": "be",
@@ -248,7 +248,7 @@
         {
           "term": "Nice to meet you.",
           "phonetic": "[naɪs tu: mi:t ju:]]",
-          "meaning": ""
+          "meaning": "很高兴见到你；很高兴认识你；见到你很高兴"
         },
         {
           "term": "new",
@@ -288,12 +288,12 @@
         {
           "term": "don't",
           "phonetic": "[dəʊnt]",
-          "meaning": ""
+          "meaning": "n. 禁忌（等于do not）\naux. 表示否定（等于do not）"
         },
         {
           "term": "do not",
           "phonetic": "[du: nɒt]",
-          "meaning": ""
+          "meaning": "不，不要，禁止"
         },
         {
           "term": "touch",
@@ -388,7 +388,7 @@
         {
           "term": "OK",
           "phonetic": "[əʊˈkeɪ]",
-          "meaning": ""
+          "meaning": "好的，可以，满意"
         },
         {
           "term": "head",
@@ -443,12 +443,12 @@
         {
           "term": "that's",
           "phonetic": "[ðæts]",
-          "meaning": ""
+          "meaning": "那是（等于That is）"
         },
         {
           "term": "that is",
           "phonetic": "[ðæt ɪz]",
-          "meaning": ""
+          "meaning": "na. 即；用于纠正之前说过的内容"
         },
         {
           "term": "man",
@@ -473,12 +473,12 @@
         {
           "term": "he's",
           "phonetic": "[hi:z]",
-          "meaning": ""
+          "meaning": "abbr. 他是（he is）；他有（he has）"
         },
         {
           "term": "he is",
           "phonetic": "[hi: ɪz]",
-          "meaning": ""
+          "meaning": "他是；他比我大两岁；通常为形容词"
         },
         {
           "term": "who",
@@ -488,12 +488,12 @@
         {
           "term": "who's",
           "phonetic": "[hu:z]",
-          "meaning": ""
+          "meaning": "abbr. 谁是（who is，who has）"
         },
         {
           "term": "who is",
           "phonetic": "[hu: ɪz]",
-          "meaning": ""
+          "meaning": "谁是；是谁；谁是呢"
         },
         {
           "term": "boy",
@@ -508,12 +508,12 @@
         {
           "term": "it's",
           "phonetic": "[ɪts]",
-          "meaning": ""
+          "meaning": "abbr. 它的（it has）；它是（it is）"
         },
         {
           "term": "it is",
           "phonetic": "[ɪt ɪz]",
-          "meaning": ""
+          "meaning": "它是；是的；这是"
         },
         {
           "term": "me",
@@ -563,7 +563,7 @@
         {
           "term": "she's",
           "phonetic": "[ʃi:z]",
-          "meaning": ""
+          "meaning": "abbr. 她是（she is）；她有（she has）"
         },
         {
           "term": "she is",
@@ -578,12 +578,12 @@
         {
           "term": "isn't",
           "phonetic": "[ˈɪznt]",
-          "meaning": ""
+          "meaning": "不是（等于is not）"
         },
         {
           "term": "is not",
           "phonetic": "[ɪz nɒt]",
-          "meaning": ""
+          "meaning": "= IS NOT equal to,不等于…"
         },
         {
           "term": "so",
@@ -653,12 +653,12 @@
         {
           "term": "toy",
           "phonetic": "[tɒɪ]",
-          "meaning": ""
+          "meaning": "玩具，玩具般，玩具性"
         },
         {
           "term": "cat",
           "phonetic": "[kæt]",
-          "meaning": ""
+          "meaning": "猫，家猫"
         },
         {
           "term": "rabbit",
@@ -778,7 +778,7 @@
         {
           "term": "Here you are.",
           "phonetic": "[hɪə ju: ɑ:]",
-          "meaning": ""
+          "meaning": "给你，这是"
         },
         {
           "term": "pencil",
@@ -818,12 +818,12 @@
         {
           "term": "UK",
           "phonetic": "[ju: ˈkeɪ]",
-          "meaning": ""
+          "meaning": "英国，联合王国"
         },
         {
           "term": "USA",
           "phonetic": "[ju: es ˈeɪ]",
-          "meaning": ""
+          "meaning": "美国，美利坚合众国"
         }
       ]
     },
