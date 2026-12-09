@@ -138,17 +138,17 @@
         {
           "term": "noodles",
           "phonetic": "[ˈnu:dlz]",
-          "meaning": ""
+          "meaning": "n. 面条，挂面（noodle的复数形式)"
         },
         {
           "term": "soup",
           "phonetic": "[su:p]",
-          "meaning": ""
+          "meaning": "n. 汤，羹；马力\nvt. 加速；增加马力"
         },
         {
           "term": "dumplings",
           "phonetic": "[ˈdʌmplɪŋz]",
-          "meaning": ""
+          "meaning": "n. 饺子；汤圆"
         },
         {
           "term": "meat",
@@ -198,7 +198,7 @@
         {
           "term": "very little",
           "phonetic": "[ˈverɪ ˈlɪtl]",
-          "meaning": ""
+          "meaning": "很少；一点点"
         }
       ]
     },
@@ -218,17 +218,17 @@
         {
           "term": "get up",
           "phonetic": "[ɡet ʌp]",
-          "meaning": ""
+          "meaning": "na. 起床；起身；站起来；叫…起床"
         },
         {
           "term": "have a class",
           "phonetic": "[hæv ə klɑ:s]",
-          "meaning": ""
+          "meaning": "上课；学生上课"
         },
         {
           "term": "have lunch",
           "phonetic": "[hæv lʌntʃ]",
-          "meaning": ""
+          "meaning": "吃午餐，用餐"
         },
         {
           "term": "play",
@@ -243,7 +243,7 @@
         {
           "term": "play games",
           "phonetic": "[pleɪ geɪmz]",
-          "meaning": ""
+          "meaning": "玩游戏，逗乐"
         },
         {
           "term": "watch",
@@ -253,7 +253,7 @@
         {
           "term": "watch TV",
           "phonetic": "[wɒtʃ ˌti:ˈvi:]",
-          "meaning": ""
+          "meaning": "v. 看电视"
         },
         {
           "term": "bed",
@@ -263,7 +263,7 @@
         {
           "term": "go to bed",
           "phonetic": "[ɡəʊ tu: bed]",
-          "meaning": ""
+          "meaning": "上床睡觉，睡觉，就寝"
         },
         {
           "term": "at",
@@ -323,7 +323,7 @@
         {
           "term": "teachers' office",
           "phonetic": "[ˈti:tʃəz ˈɒfɪs]",
-          "meaning": ""
+          "meaning": "教师办公室，教师办公室"
         },
         {
           "term": "gate",
@@ -333,12 +333,12 @@
         {
           "term": "school gate",
           "phonetic": "[sku:l ɡeɪt]",
-          "meaning": ""
+          "meaning": "校门；学校大门"
         },
         {
           "term": "of course",
           "phonetic": "[ɒv kɔ:s]",
-          "meaning": ""
+          "meaning": "na. 当然"
         }
       ]
     },
@@ -353,37 +353,37 @@
         {
           "term": "Math",
           "phonetic": "[mæθ]",
-          "meaning": ""
+          "meaning": "n.数学"
         },
         {
           "term": "PE",
           "phonetic": "[ˌpɪˈi:]",
-          "meaning": ""
+          "meaning": "abbr. 体育课，体能训练（physical education）"
         },
         {
           "term": "Music",
           "phonetic": "[ˈmju:zɪk]",
-          "meaning": ""
+          "meaning": "n.音乐,乐曲"
         },
         {
           "term": "Chinese",
           "phonetic": "[tʃaɪˈni:z]",
-          "meaning": ""
+          "meaning": "n. 中文，汉语；中国人\nadj. 中国的，中国人的；中国话的"
         },
         {
           "term": "English",
           "phonetic": "[ˈɪŋɡlɪʃ]",
-          "meaning": ""
+          "meaning": "n. 英语；英国人；英文；英格兰人\nadj. 英国人的；英国的；英文的\nvt. 把…译成英语"
         },
         {
           "term": "Science",
           "phonetic": "[ˈsaɪəns]",
-          "meaning": ""
+          "meaning": "n.科学,自然科学,理科"
         },
         {
           "term": "Art",
           "phonetic": "[ɑ:t]",
-          "meaning": ""
+          "meaning": "n.艺术,艺术品,技术,巧妙,美术"
         },
         {
           "term": "let",
@@ -393,7 +393,7 @@
         {
           "term": "be good at",
           "phonetic": "[bi: ɡud æt]",
-          "meaning": ""
+          "meaning": "擅长，精通，有才能"
         },
         {
           "term": "drawing",
@@ -413,37 +413,37 @@
         {
           "term": "Tuesday",
           "phonetic": "[ˈtju:zdeɪ]",
-          "meaning": ""
+          "meaning": "星期二，周二"
         },
         {
           "term": "Sunday",
           "phonetic": "[ˈsʌndeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期日；礼拜日"
         },
         {
           "term": "Monday",
           "phonetic": "[ˈmʌndeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期一"
         },
         {
           "term": "Wednesday",
           "phonetic": "[ˈwenzdeɪ]",
-          "meaning": ""
+          "meaning": "星期三，工作日"
         },
         {
           "term": "Thursday",
           "phonetic": "[ˈθɜ:zdeɪ]",
-          "meaning": ""
+          "meaning": "星期四，周四"
         },
         {
           "term": "Friday",
           "phonetic": "[ˈfraɪdeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期五"
         },
         {
           "term": "Saturday",
           "phonetic": "[ˈsætədeɪ]",
-          "meaning": ""
+          "meaning": "星期六，周末"
         },
         {
           "term": "week",
@@ -473,7 +473,7 @@
         {
           "term": "draw pictures",
           "phonetic": "[drɔ: ˈpɪktʃəz]",
-          "meaning": ""
+          "meaning": "画图，绘图，绘制"
         }
       ]
     },
@@ -483,7 +483,7 @@
         {
           "term": "play ball",
           "phonetic": "[pleɪ bɔ:l]",
-          "meaning": ""
+          "meaning": "开始活动；开始赛球"
         },
         {
           "term": "run",
@@ -513,7 +513,7 @@
         {
           "term": "jump rope",
           "phonetic": "[dʒʌmp rəup]",
-          "meaning": ""
+          "meaning": "跳绳游戏；跨越横线"
         },
         {
           "term": "basketball",
@@ -523,7 +523,7 @@
         {
           "term": "play basketball",
           "phonetic": "[pleɪ ˈbɑ:skɪtbɔ:l]",
-          "meaning": ""
+          "meaning": "打篮球；玩篮球；篮球锻炼知多少"
         },
         {
           "term": "sing",
@@ -538,7 +538,7 @@
         {
           "term": "sing songs",
           "phonetic": "[sɪŋ ˈsɒŋz]",
-          "meaning": ""
+          "meaning": "唱歌，唱曲，吟唱"
         },
         {
           "term": "after",
@@ -548,7 +548,7 @@
         {
           "term": "after class",
           "phonetic": "[ˈɑ:ftə klɑ:s]",
-          "meaning": ""
+          "meaning": "n. 下课后"
         },
         {
           "term": "together",
@@ -558,7 +558,7 @@
         {
           "term": "OK",
           "phonetic": "[əʊˈkeɪ]",
-          "meaning": ""
+          "meaning": "好的，可以，满意"
         },
         {
           "term": "every",

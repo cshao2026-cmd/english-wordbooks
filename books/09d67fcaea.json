@@ -53,12 +53,12 @@
         {
           "term": "thank you",
           "phonetic": "[θæŋk ju:]",
-          "meaning": ""
+          "meaning": "int. （表示感激）谢谢你；（接受好意）好；（婉言谢绝）不用了\nn. 感谢；谢意；酬谢；谢辞"
         },
         {
           "term": "very much",
           "phonetic": "[ˈverɪ mʌtʃ]",
-          "meaning": ""
+          "meaning": "adv. 非常"
         },
         {
           "term": "pen",
@@ -198,7 +198,7 @@
         {
           "term": "Mr.",
           "phonetic": "[ˈmɪstə]",
-          "meaning": ""
+          "meaning": "n. 先生"
         },
         {
           "term": "good",
@@ -213,7 +213,7 @@
         {
           "term": "Miss",
           "phonetic": "[mɪs]",
-          "meaning": ""
+          "meaning": "n.过错,避免,失败,小姐,姑娘vt.未得到,未达到,未听到,思念,未觉察,错过,遗漏,逃脱vi.失败,击不中"
         },
         {
           "term": "new",
@@ -228,12 +228,12 @@
         {
           "term": "French",
           "phonetic": "[frentʃ]",
-          "meaning": ""
+          "meaning": "n. 法国人；法语\nadj. 法国的；法语的；法国人的"
         },
         {
           "term": "German",
           "phonetic": "[ˈdʒɜ:mən]",
-          "meaning": ""
+          "meaning": "n. 德语；德国人\nadj. 德国的；德语的，德国人的"
         },
         {
           "term": "nice",
@@ -248,17 +248,17 @@
         {
           "term": "Japanese",
           "phonetic": "[dʒæpəˈni:z]",
-          "meaning": ""
+          "meaning": "n. 日本人；日语\nadj. 日本（人）的；日语的"
         },
         {
           "term": "Korean",
           "phonetic": "[kəˈrɪən]",
-          "meaning": ""
+          "meaning": "adj. 韩国人的；韩国语的；朝鲜人的；朝鲜语的\nn. 韩国人；韩国语；朝鲜人；朝鲜语"
         },
         {
           "term": "Chinese",
           "phonetic": "[tʃaɪˈni:z]",
-          "meaning": ""
+          "meaning": "n. 中文，汉语；中国人\nadj. 中国的，中国人的；中国话的"
         },
         {
           "term": "too",
@@ -273,62 +273,62 @@
         {
           "term": "Swedish",
           "phonetic": "[ˈswi:dɪʃ]",
-          "meaning": ""
+          "meaning": "n. 瑞典语；瑞典人\nadj. 瑞典的；瑞典语的；瑞典人的"
         },
         {
           "term": "English",
           "phonetic": "[ˈɪŋɡlɪʃ]",
-          "meaning": ""
+          "meaning": "n. 英语；英国人；英文；英格兰人\nadj. 英国人的；英国的；英文的\nvt. 把…译成英语"
         },
         {
           "term": "American",
           "phonetic": "[əˈmerɪkən]",
-          "meaning": ""
+          "meaning": "n. 美国人，美洲人；美国英语\nadj. 美国的，美洲的；地道美国式的"
         },
         {
           "term": "Italian",
           "phonetic": "[ɪˈtæljən]",
-          "meaning": ""
+          "meaning": "n. 意大利人；意大利语\nadj. 意大利的；意大利文化的；意大利语的"
         },
         {
           "term": "Volvo",
           "phonetic": "[ˈvɒlvəʊ]",
-          "meaning": ""
+          "meaning": "沃尔沃（瑞典汽车品牌）"
         },
         {
           "term": "Peugeot",
           "phonetic": "[ˈpɜ:ʒəʊ]",
-          "meaning": ""
+          "meaning": "标致（法国汽车品牌）"
         },
         {
           "term": "Mercedes",
           "phonetic": "[ˈməseɪdi:z]",
-          "meaning": ""
+          "meaning": "梅赛德斯（德国汽车品牌，即奔驰）"
         },
         {
           "term": "Toyota",
           "phonetic": "[tɒɪˈəʊtə]",
-          "meaning": ""
+          "meaning": "丰田（日本汽车品牌）"
         },
         {
           "term": "Daewoo",
           "phonetic": "[ˈdeɪwu:]",
-          "meaning": ""
+          "meaning": "大宇（韩国汽车品牌）"
         },
         {
           "term": "Mini",
           "phonetic": "[ˈmɪnɪ]",
-          "meaning": ""
+          "meaning": "n. 迷你型；微型汽车；超短裙\nadj. 微型的；袖珍的\nabbr. 微型汽车（minicar）；微型计算机（minicomputer）"
         },
         {
           "term": "Ford",
           "phonetic": "[fɔ:d]",
-          "meaning": ""
+          "meaning": "n. 浅滩；Ford：福特汽车公司\nvt. 涉过；徒涉\nvi. 涉水而过"
         },
         {
           "term": "Fiat",
           "phonetic": "[ˈfi:æt]",
-          "meaning": ""
+          "meaning": "n.命令,法令,许可,批准"
         }
       ]
     },
@@ -338,7 +338,7 @@
         {
           "term": "I",
           "phonetic": "[aɪ]",
-          "meaning": ""
+          "meaning": "n. 碘元素；英语字母I\npron. 我"
         },
         {
           "term": "am",
@@ -398,12 +398,12 @@
         {
           "term": "taxi driver",
           "phonetic": "[ˈtæksɪ ˈdraɪvə]",
-          "meaning": ""
+          "meaning": "n. 计程车司机"
         },
         {
           "term": "air hostess",
           "phonetic": "[eə ˈhəʊstɪs]",
-          "meaning": ""
+          "meaning": "n. （客机上的）女乘务员；空中小姐"
         },
         {
           "term": "postman",
@@ -703,7 +703,7 @@
         {
           "term": "Danish",
           "phonetic": "[ˈdeɪnɪʃ]",
-          "meaning": ""
+          "meaning": "n. 丹麦语\nadj. 丹麦的；丹麦人的；丹麦语（文）的"
         },
         {
           "term": "friend",
@@ -713,7 +713,7 @@
         {
           "term": "Norwegian",
           "phonetic": "[nɔ:ˈwi:dʒən]",
-          "meaning": ""
+          "meaning": "adj. 挪威的；挪威语的；挪威人的\nn. 挪威语；挪威人"
         },
         {
           "term": "passport",
@@ -733,12 +733,12 @@
         {
           "term": "Russian",
           "phonetic": "[ˈrʌʃən]",
-          "meaning": ""
+          "meaning": "n. 俄语；俄国人\nadj. 俄国的；俄语的"
         },
         {
           "term": "Dutch",
           "phonetic": "[dʌtʃ]",
-          "meaning": ""
+          "meaning": "n. 荷兰人；荷兰语\nadj. 荷兰的；荷兰人的；荷兰语的\nadv. 费用平摊地；各自付账地"
         },
         {
           "term": "these",
@@ -783,12 +783,12 @@
         {
           "term": "hard-working",
           "phonetic": "[hɑ:d ˈwɜ:kɪŋ]",
-          "meaning": ""
+          "meaning": "adj. 勤勉的；勤奋的；勤劳的"
         },
         {
           "term": "sales rep",
           "phonetic": "[seɪlz rep]",
-          "meaning": ""
+          "meaning": "销售代表；推销员"
         },
         {
           "term": "man",
@@ -838,12 +838,12 @@
         {
           "term": "Mum",
           "phonetic": "[mʌm]",
-          "meaning": ""
+          "meaning": "n.[植](=chrysanthemum)菊花,沉默adj.沉默的vi.演哑剧int.别说话!"
         },
         {
           "term": "sit down",
           "phonetic": "[sɪt daʊn]",
-          "meaning": ""
+          "meaning": "na. 坐下；住定；占有；(坐下来)开始工作(谈判等)"
         },
         {
           "term": "right",
@@ -853,7 +853,7 @@
         {
           "term": "ice cream",
           "phonetic": "[aɪs kri:m]",
-          "meaning": ""
+          "meaning": "n. 【食】冰淇淋"
         },
         {
           "term": "big",
@@ -1058,7 +1058,7 @@
         {
           "term": "dressing table",
           "phonetic": "[ˈdresɪŋ ˈteɪbl]",
-          "meaning": ""
+          "meaning": "梳妆台"
         },
         {
           "term": "magazine",
@@ -1088,7 +1088,7 @@
         {
           "term": "Mrs.",
           "phonetic": "[ˈmɪsɪz]",
-          "meaning": ""
+          "meaning": "n. 先生"
         },
         {
           "term": "kitchen",
@@ -1158,7 +1158,7 @@
         {
           "term": "living room",
           "phonetic": "[ˈlɪvɪŋ ru:m]",
-          "meaning": ""
+          "meaning": "n. 客厅；起居室"
         },
         {
           "term": "near",
@@ -1273,22 +1273,22 @@
         {
           "term": "put on",
           "phonetic": "[put ɒn]",
-          "meaning": ""
+          "meaning": "na. 假话"
         },
         {
           "term": "take off",
           "phonetic": "[teɪk ɒf]",
-          "meaning": ""
+          "meaning": "v. (飞机)起飞；出去；拿掉；移送"
         },
         {
           "term": "turn on",
           "phonetic": "[tɜ:n ɒn]",
-          "meaning": ""
+          "meaning": "na. 转向；对…进行突击"
         },
         {
           "term": "turn off",
           "phonetic": "[tɜ:n ɒf]",
-          "meaning": ""
+          "meaning": "v. 关掉"
         }
       ]
     },
@@ -1343,7 +1343,7 @@
         {
           "term": "cat",
           "phonetic": "[kæt]",
-          "meaning": ""
+          "meaning": "n. 猫，猫科动物"
         },
         {
           "term": "type",
@@ -1673,7 +1673,7 @@
         {
           "term": "in front of",
           "phonetic": "[ɪn frʌnt ɒv]",
-          "meaning": ""
+          "meaning": "na. 在…的前面"
         },
         {
           "term": "careful",
@@ -1778,7 +1778,7 @@
         {
           "term": "of course",
           "phonetic": "[ɒv kɔ:s]",
-          "meaning": ""
+          "meaning": "na. 当然"
         },
         {
           "term": "kettle",
@@ -1928,7 +1928,7 @@
         {
           "term": "Scotch whisky",
           "phonetic": "[skɒtʃ ˈhwɪskɪ]",
-          "meaning": ""
+          "meaning": "苏格兰威士忌"
         },
         {
           "term": "choice",
@@ -2038,7 +2038,7 @@
         {
           "term": "pea",
           "phonetic": "[pi:]",
-          "meaning": ""
+          "meaning": "n. 豌豆"
         },
         {
           "term": "bean",
@@ -2068,7 +2068,7 @@
         {
           "term": "Greece",
           "phonetic": "[ɡri:s]",
-          "meaning": ""
+          "meaning": "希腊（欧洲南部国家）"
         },
         {
           "term": "climate",
@@ -2138,117 +2138,117 @@
         {
           "term": "January",
           "phonetic": "[ˈdʒænjʊərɪ]",
-          "meaning": ""
+          "meaning": "n. 一月"
         },
         {
           "term": "February",
           "phonetic": "[ˈfebrʊərɪ]",
-          "meaning": ""
+          "meaning": "n. 二月"
         },
         {
           "term": "March",
           "phonetic": "[mɑ:tʃ]",
-          "meaning": ""
+          "meaning": "n.行军,步伐,进行曲vi.进军,前进vt.使行军,使行进n.(March)三月(略作Mar)"
         },
         {
           "term": "April",
           "phonetic": "[ˈeɪprəl]",
-          "meaning": ""
+          "meaning": "n. 四月"
         },
         {
           "term": "May",
           "phonetic": "[meɪ]",
-          "meaning": ""
+          "meaning": "aux.可能,也许,可以,祝,愿n.(May) 五月,能,可能"
         },
         {
           "term": "June",
           "phonetic": "[dʒu:n]",
-          "meaning": ""
+          "meaning": "n. 六月；琼（人名，来源于拉丁语，含义是“年轻气盛的六月”）"
         },
         {
           "term": "July",
           "phonetic": "[dʒuˈlaɪ]",
-          "meaning": ""
+          "meaning": "n. 七月"
         },
         {
           "term": "August",
           "phonetic": "[ˈɔ:ɡəst]",
-          "meaning": ""
+          "meaning": "n. 八月（简写为Aug）\nadj. 威严的；令人敬畏的"
         },
         {
           "term": "September",
           "phonetic": "[sepˈtembə]",
-          "meaning": ""
+          "meaning": "n. 九月"
         },
         {
           "term": "October",
           "phonetic": "[ɒkˈtəʊbə]",
-          "meaning": ""
+          "meaning": "n. [天] 十月"
         },
         {
           "term": "November",
           "phonetic": "[nəʊˈvembə]",
-          "meaning": ""
+          "meaning": "n. 十一月"
         },
         {
           "term": "December",
           "phonetic": "[dɪˈsembə]",
-          "meaning": ""
+          "meaning": "n. 十二月"
         },
         {
           "term": "the U.S.",
           "phonetic": "[ðə ˈjuˈes]",
-          "meaning": ""
+          "meaning": "n. 美利坚合众国，美国"
         },
         {
           "term": "Brazil",
           "phonetic": "[brəˈzɪl]",
-          "meaning": ""
+          "meaning": "n. 巴西（拉丁美洲国家）"
         },
         {
           "term": "Holland",
           "phonetic": "[ˈhɒlənd]",
-          "meaning": ""
+          "meaning": "n. 荷兰"
         },
         {
           "term": "England",
           "phonetic": "[ˈɪnɡlənd]",
-          "meaning": ""
+          "meaning": "n. 英格兰"
         },
         {
           "term": "France",
           "phonetic": "[frɑ:ns]",
-          "meaning": ""
+          "meaning": "n. 法国；法郎士（姓氏）"
         },
         {
           "term": "Germany",
           "phonetic": "[ˈdʒɜ:mənɪ]",
-          "meaning": ""
+          "meaning": "n. 德国"
         },
         {
           "term": "Italy",
           "phonetic": "[ˈɪtəlɪ]",
-          "meaning": ""
+          "meaning": "n. 意大利（欧洲南部国家）"
         },
         {
           "term": "Norway",
           "phonetic": "[ˈnɔ:weɪ]",
-          "meaning": ""
+          "meaning": "n. 挪威（北欧国家名）"
         },
         {
           "term": "Russia",
           "phonetic": "[ˈrʌʃə]",
-          "meaning": ""
+          "meaning": "n. 俄罗斯"
         },
         {
           "term": "Spain",
           "phonetic": "[speɪn]",
-          "meaning": ""
+          "meaning": "n. 西班牙"
         },
         {
           "term": "Sweden",
           "phonetic": "[ˈswi:dn]",
-          "meaning": ""
+          "meaning": "n. 瑞典（欧洲国家）"
         }
       ]
     },
@@ -2343,107 +2343,107 @@
         {
           "term": "Australia",
           "phonetic": "[ɒsˈtreɪljə]",
-          "meaning": ""
+          "meaning": "n. 澳大利亚，澳洲"
         },
         {
           "term": "Australian",
           "phonetic": "[ɒˈstreɪlɪən]",
-          "meaning": ""
+          "meaning": "adj. 澳大利亚的，澳大利亚人的\nn. 澳大利亚人"
         },
         {
           "term": "Austria",
           "phonetic": "[ˈɒstrɪə]",
-          "meaning": ""
+          "meaning": "n. 奥地利"
         },
         {
           "term": "Austrian",
           "phonetic": "[ˈɒstrɪən]",
-          "meaning": ""
+          "meaning": "n. 奥地利人\nadj. 奥地利的；奥地利人的"
         },
         {
           "term": "Canada",
           "phonetic": "[ˈkænədə]",
-          "meaning": ""
+          "meaning": "n. 加拿大（北美洲国家）"
         },
         {
           "term": "Canadian",
           "phonetic": "[kəˈneɪdɪən]",
-          "meaning": ""
+          "meaning": "n. 加拿大人\nadj. 加拿大（人）的"
         },
         {
           "term": "China",
           "phonetic": "[ˈtʃaɪnə]",
-          "meaning": ""
+          "meaning": "n. 中国\nn. china，瓷器\nadj. 中国的；中国制造的\nadj. china，瓷制的"
         },
         {
           "term": "Finland",
           "phonetic": "[ˈfɪnlənd]",
-          "meaning": ""
+          "meaning": "n. 芬兰（欧洲）"
         },
         {
           "term": "Finnish",
           "phonetic": "[ˈfɪnɪʃ]",
-          "meaning": ""
+          "meaning": "n. 芬兰人，芬兰语\nadj. 芬兰的，芬兰语的"
         },
         {
           "term": "India",
           "phonetic": "[ˈɪndjə]",
-          "meaning": ""
+          "meaning": "n. 印度（南亚国家）"
         },
         {
           "term": "Indian",
           "phonetic": "[ˈɪndɪən]",
-          "meaning": ""
+          "meaning": "n. 印度人；印第安人；印第安语\nadj. 印度的；印第安人的；印第安语的"
         },
         {
           "term": "Japan",
           "phonetic": "[dʒəˈpæn]",
-          "meaning": ""
+          "meaning": "n. 日本（东亚国家名）"
         },
         {
           "term": "Nigeria",
           "phonetic": "[naɪˈdʒɪərɪə]",
-          "meaning": ""
+          "meaning": "n. 尼日利亚（位于非洲）"
         },
         {
           "term": "Nigerian",
           "phonetic": "[naɪˈdʒɪərɪən]",
-          "meaning": ""
+          "meaning": "n. 尼日利亚人；adj. 尼日利亚的"
         },
         {
           "term": "Turkey",
           "phonetic": "[ˈtɜ:kɪ]",
-          "meaning": ""
+          "meaning": "n. 土耳其（横跨欧亚两洲的国家）"
         },
         {
           "term": "Turkish",
           "phonetic": "[ˈtɜ:kɪʃ]",
-          "meaning": ""
+          "meaning": "n. 土耳其语\nadj. 土耳其人的，土耳其语的；土耳其的；突厥诸语言的"
         },
         {
           "term": "Korea",
           "phonetic": "[kəˈrɪə]",
-          "meaning": ""
+          "meaning": "n. 韩国；朝鲜"
         },
         {
           "term": "Polish",
           "phonetic": "[ˈpəʊlɪʃ]",
-          "meaning": ""
+          "meaning": "n. 磨光，擦亮；上光剂，擦亮剂；优雅，精良\nvi. 擦亮，变光滑\nvt. 磨光，使发亮\nadj. 波兰的"
         },
         {
           "term": "Poland",
           "phonetic": "[ˈpəʊlənd]",
-          "meaning": ""
+          "meaning": "n. 波兰（欧洲国家）"
         },
         {
           "term": "Thai",
           "phonetic": "[taɪ]",
-          "meaning": ""
+          "meaning": "n. 泰国人；泰国语\nadj. 泰国的；泰国人的"
         },
         {
           "term": "Thailand",
           "phonetic": "[ˈtaɪlænd]",
-          "meaning": ""
+          "meaning": "n. 泰国（东南亚国家名）"
         }
       ]
     },
@@ -2513,7 +2513,7 @@
         {
           "term": "o'clock",
           "phonetic": "[əˈklɒk]",
-          "meaning": ""
+          "meaning": "abbr. …点钟（等于of the clock）"
         },
         {
           "term": "shop",
@@ -2538,12 +2538,12 @@
         {
           "term": "writing paper",
           "phonetic": "[ˈraɪtɪŋ ˈpeɪpə]",
-          "meaning": ""
+          "meaning": "书写纸；信纸"
         },
         {
           "term": "shop assistant",
           "phonetic": "[ʃɒp əˈsɪstənt]",
-          "meaning": ""
+          "meaning": "n. 店员；售货员"
         },
         {
           "term": "size",
@@ -2663,7 +2663,7 @@
         {
           "term": "stomach ache",
           "phonetic": "[ˈstʌmək eɪk]",
-          "meaning": ""
+          "meaning": "n. 胃痛；腹痛"
         },
         {
           "term": "medicine",
@@ -2678,7 +2678,7 @@
         {
           "term": "flu",
           "phonetic": "[flu:]",
-          "meaning": ""
+          "meaning": "n. 流感"
         },
         {
           "term": "measles",
@@ -2708,7 +2708,7 @@
         {
           "term": "get up",
           "phonetic": "[ɡet ʌp]",
-          "meaning": ""
+          "meaning": "na. 起床；起身；站起来；叫…起床"
         },
         {
           "term": "yet",
@@ -2768,7 +2768,7 @@
         {
           "term": "lean out of",
           "phonetic": "[li:n aʊt ɒv]",
-          "meaning": ""
+          "meaning": "身体探出"
         },
         {
           "term": "break",
@@ -2788,7 +2788,7 @@
         {
           "term": "Dad",
           "phonetic": "[dæd]",
-          "meaning": ""
+          "meaning": "n.爸爸,爹爹"
         },
         {
           "term": "key",
@@ -2863,22 +2863,22 @@
         {
           "term": "Monday",
           "phonetic": "[ˈmʌndeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期一"
         },
         {
           "term": "Tuesday",
           "phonetic": "[ˈtju:zdeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期二"
         },
         {
           "term": "Wednesday",
           "phonetic": "[ˈwenzdeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期三"
         },
         {
           "term": "Thursday",
           "phonetic": "[ˈθɜ:zdeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期四"
         },
         {
           "term": "keep",
@@ -2898,17 +2898,17 @@
         {
           "term": "Friday",
           "phonetic": "[ˈfraɪdeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期五"
         },
         {
           "term": "Saturday",
           "phonetic": "[ˈsætədeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期六"
         },
         {
           "term": "Sunday",
           "phonetic": "[ˈsʌndeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期日；礼拜日"
         },
         {
           "term": "country",
@@ -3008,7 +3008,7 @@
         {
           "term": "Denmark",
           "phonetic": "[ˈdenmɑ:k]",
-          "meaning": ""
+          "meaning": "n. 丹麦（欧洲国家）"
         }
       ]
     },
@@ -3068,7 +3068,7 @@
         {
           "term": "London",
           "phonetic": "[ˈlʌndən]",
-          "meaning": ""
+          "meaning": "n. 伦敦"
         },
         {
           "term": "suddenly",
@@ -3078,7 +3078,7 @@
         {
           "term": "bus stop",
           "phonetic": "[bʌs stɒp]",
-          "meaning": ""
+          "meaning": "n. 公共汽车停靠站"
         },
         {
           "term": "smile",
@@ -3088,7 +3088,7 @@
         {
           "term": "pleasantly",
           "phonetic": "[ˈplezntlɪ]",
-          "meaning": ""
+          "meaning": "adv. 愉快地；和蔼地，亲切地；友好地"
         },
         {
           "term": "understand",
@@ -3113,7 +3113,7 @@
         {
           "term": "phrasebook",
           "phonetic": "[ˈfreɪzbʊk]",
-          "meaning": ""
+          "meaning": "n. 短语手册；外语常用语手册"
         },
         {
           "term": "phrase",
@@ -3193,7 +3193,7 @@
         {
           "term": "appointment",
           "phonetic": "[əˈpɒɪntmənt]",
-          "meaning": ""
+          "meaning": "n. 任命；约定；任命的职位"
         },
         {
           "term": "urgent",
@@ -3248,7 +3248,7 @@
         {
           "term": "groceries",
           "phonetic": "[ˈɡrəʊsərɪz]",
-          "meaning": ""
+          "meaning": "n. 杂货；食品；生活用品"
         },
         {
           "term": "fruit",
@@ -3363,7 +3363,7 @@
         {
           "term": "Paris",
           "phonetic": "[ˈpærɪs]",
-          "meaning": ""
+          "meaning": "n. 巴黎（法国首都）；帕里斯（特洛伊王子）"
         },
         {
           "term": "cinema",
@@ -3423,7 +3423,7 @@
         {
           "term": "lamp-post",
           "phonetic": "[læmp pəʊst]",
-          "meaning": ""
+          "meaning": "n. 路灯柱；灯杆"
         },
         {
           "term": "repair",
@@ -3453,7 +3453,7 @@
         {
           "term": "how long",
           "phonetic": "[haʊ lɒŋ]",
-          "meaning": ""
+          "meaning": "conj. 多长时间"
         },
         {
           "term": "since",
@@ -3558,17 +3558,17 @@
         {
           "term": "New York",
           "phonetic": "[ˈnju: ˈjɔ:k]",
-          "meaning": ""
+          "meaning": "n. 【城】纽约州"
         },
         {
           "term": "Tokyo",
           "phonetic": "[ˈtəʊkɪəʊ]",
-          "meaning": ""
+          "meaning": "n. 东京（日本首都）"
         },
         {
           "term": "Madrid",
           "phonetic": "[məˈdrɪd]",
-          "meaning": ""
+          "meaning": "马德里（西班牙首都）"
         },
         {
           "term": "fly",
@@ -3578,47 +3578,47 @@
         {
           "term": "Athens",
           "phonetic": "[ˈæθɪnz]",
-          "meaning": ""
+          "meaning": "n. 雅典（希腊首都）"
         },
         {
           "term": "Berlin",
           "phonetic": "[bɜ:ˈlɪn]",
-          "meaning": ""
+          "meaning": "n. 柏林"
         },
         {
           "term": "Bombay",
           "phonetic": "[bɒmˈbeɪ]",
-          "meaning": ""
+          "meaning": "孟买（印度城市，现称 Mumbai）"
         },
         {
           "term": "Geneva",
           "phonetic": "[dʒɪˈni:və]",
-          "meaning": ""
+          "meaning": "n. 日内瓦（瑞士西南部城市）"
         },
         {
           "term": "Moscow",
           "phonetic": "[ˈmɒskəʊ]",
-          "meaning": ""
+          "meaning": "n. 莫斯科（俄罗斯首都）"
         },
         {
           "term": "Rome",
           "phonetic": "[rəʊm]",
-          "meaning": ""
+          "meaning": "n. 罗马（意大利首都）"
         },
         {
           "term": "Seoul",
           "phonetic": "[səʊl]",
-          "meaning": ""
+          "meaning": "n. 汉城，首尔（韩国首都）"
         },
         {
           "term": "Stockholm",
           "phonetic": "[ˈstɒkhəʊm]",
-          "meaning": ""
+          "meaning": "n. 斯德哥尔摩（瑞典首都）"
         },
         {
           "term": "Sydney",
           "phonetic": "[ˈsɪdnɪ]",
-          "meaning": ""
+          "meaning": "n. 悉尼（澳大利亚港市）"
         }
       ]
     },
@@ -3683,7 +3683,7 @@
         {
           "term": "describe",
           "phonetic": "[dɪsˈkraɪb]",
-          "meaning": ""
+          "meaning": "vt. 描述，形容；描绘"
         },
         {
           "term": "zip",
@@ -3708,7 +3708,7 @@
         {
           "term": "pence",
           "phonetic": "[pens]",
-          "meaning": ""
+          "meaning": "n. 便士（penny的复数）"
         },
         {
           "term": "belong",
@@ -3753,7 +3753,7 @@
         {
           "term": "stand up",
           "phonetic": "[stænd ʌp]",
-          "meaning": ""
+          "meaning": "na. 站起来；持久；露头角；〔美俚〕背约"
         },
         {
           "term": "help",
@@ -3763,7 +3763,7 @@
         {
           "term": "at once",
           "phonetic": "[æt wʌns]",
-          "meaning": ""
+          "meaning": "na. 立刻；同时"
         },
         {
           "term": "sure",
@@ -3773,7 +3773,7 @@
         {
           "term": "X-ray",
           "phonetic": "[ˈeksˈreɪ]",
-          "meaning": ""
+          "meaning": "n. 伦琴射线；X光；X光照片\nadj. 伦琴线的\nv. 用X线检查[摄影,处理,治疗]"
         },
         {
           "term": "licence",
@@ -3788,7 +3788,7 @@
         {
           "term": "Scotland",
           "phonetic": "[ˈskɒtlənd]",
-          "meaning": ""
+          "meaning": "n. 苏格兰"
         },
         {
           "term": "card",
@@ -3988,7 +3988,7 @@
         {
           "term": "mistake",
           "phonetic": "[mɪsˈteɪk]",
-          "meaning": ""
+          "meaning": "n. 错误；误会；过失\nvt. 弄错；误解\nvi. 弄错；误解"
         },
         {
           "term": "present",
@@ -4033,7 +4033,7 @@
         {
           "term": "as well",
           "phonetic": "[æz wel]",
-          "meaning": ""
+          "meaning": "na. 也；同样"
         },
         {
           "term": "suit",
@@ -4058,7 +4058,7 @@
         {
           "term": "a little",
           "phonetic": "[ə ˈlɪtl]",
-          "meaning": ""
+          "meaning": "n. 一点"
         },
         {
           "term": "teaspoonful",
@@ -4073,7 +4073,7 @@
         {
           "term": "a few",
           "phonetic": "[ə fju:]",
-          "meaning": ""
+          "meaning": "na. 几个；〔反语〕很多；〈俚〉一点点"
         },
         {
           "term": "pity",
@@ -4193,7 +4193,7 @@
         {
           "term": "get off",
           "phonetic": "[ɡet ɒf]",
-          "meaning": ""
+          "meaning": "na. 下车；脱下(衣服等)；脱(衣)；下(马)"
         },
         {
           "term": "tramp",
@@ -4278,7 +4278,7 @@
         {
           "term": "dining room",
           "phonetic": "[ˈdaɪnɪŋ ru:m]",
-          "meaning": ""
+          "meaning": "n. 饭厅；餐厅"
         },
         {
           "term": "coin",
@@ -4498,7 +4498,7 @@
         {
           "term": "at least",
           "phonetic": "[æt li:st]",
-          "meaning": ""
+          "meaning": "na. 至少"
         },
         {
           "term": "actor",
@@ -4538,7 +4538,7 @@
         {
           "term": "speed limit",
           "phonetic": "[spi:d ˈlɪmɪt]",
-          "meaning": ""
+          "meaning": "n. （道路的）最高车速限制"
         },
         {
           "term": "dream",
@@ -4573,7 +4573,7 @@
         {
           "term": "Egypt",
           "phonetic": "[ˈi:dʒɪpt]",
-          "meaning": ""
+          "meaning": "n. 埃及（非洲国家）"
         },
         {
           "term": "abroad",
@@ -4603,7 +4603,7 @@
         {
           "term": "mink coat",
           "phonetic": "[mɪŋk kəʊt]",
-          "meaning": ""
+          "meaning": "貂皮大衣"
         }
       ]
     },
@@ -4618,7 +4618,7 @@
         {
           "term": "get married",
           "phonetic": "[ɡet ˈmærɪd]",
-          "meaning": ""
+          "meaning": "na. 结婚"
         },
         {
           "term": "hotel",
@@ -4713,12 +4713,12 @@
         {
           "term": "get on",
           "phonetic": "[ɡet ɒn]",
-          "meaning": ""
+          "meaning": "na. 上马；安上；过日子；相投 (with together)"
         },
         {
           "term": "middle-aged",
           "phonetic": "[ˈmɪdlˈeɪdʒɪd]",
-          "meaning": ""
+          "meaning": "adj. 中年的；具有中年人特点的；适合于中年人的"
         },
         {
           "term": "opposite",
@@ -4768,7 +4768,7 @@
         {
           "term": "embarrassed",
           "phonetic": "[ɪmˈbærəst]",
-          "meaning": ""
+          "meaning": "v. 使...困窘；使...局促不安（embarrass的过去分词形式）\nadj. 尴尬的；窘迫的"
         },
         {
           "term": "worried",
@@ -4798,7 +4798,7 @@
         {
           "term": "beauty spot",
           "phonetic": "[ˈbju:tɪ spɒt]",
-          "meaning": ""
+          "meaning": "风景区；美人痣"
         },
         {
           "term": "hundred",
@@ -4833,7 +4833,7 @@
         {
           "term": "litter basket",
           "phonetic": "[ˈlɪtə ˈbɑ:skɪt]",
-          "meaning": ""
+          "meaning": "垃圾筐；废物箱"
         },
         {
           "term": "place",
