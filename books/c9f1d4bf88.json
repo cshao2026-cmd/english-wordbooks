@@ -18,62 +18,62 @@
         {
           "term": "January",
           "phonetic": "[ˈdʒænjʊərɪ]",
-          "meaning": ""
+          "meaning": "一月，年初"
         },
         {
           "term": "February",
           "phonetic": "[ˈfebrʊərɪ]",
-          "meaning": ""
+          "meaning": "二月，二月份"
         },
         {
           "term": "March",
           "phonetic": "[mɑ:tʃ]",
-          "meaning": ""
+          "meaning": "三月，行进"
         },
         {
           "term": "April",
           "phonetic": "[ˈeɪprəl]",
-          "meaning": ""
+          "meaning": "四月，春季的第四个月"
         },
         {
           "term": "May",
           "phonetic": "[meɪ]",
-          "meaning": ""
+          "meaning": "aux.可能,也许,可以,祝,愿n.(May) 五月,能,可能"
         },
         {
           "term": "June",
           "phonetic": "[dʒu:n]",
-          "meaning": ""
+          "meaning": "六月，六月份"
         },
         {
           "term": "July",
           "phonetic": "[dʒuˈlaɪ]",
-          "meaning": ""
+          "meaning": "n. 七月"
         },
         {
           "term": "August",
           "phonetic": "[ˈɔ:ɡəst]",
-          "meaning": ""
+          "meaning": "重要，尊贵"
         },
         {
           "term": "September",
           "phonetic": "[sepˈtembə]",
-          "meaning": ""
+          "meaning": "n. 九月"
         },
         {
           "term": "October",
           "phonetic": "[ɒkˈtəʊbə]",
-          "meaning": ""
+          "meaning": "十月份，秋季"
         },
         {
           "term": "November",
           "phonetic": "[nəʊˈvembə]",
-          "meaning": ""
+          "meaning": "n. 十一月"
         },
         {
           "term": "December",
           "phonetic": "[dɪˈsembə]",
-          "meaning": ""
+          "meaning": "n. 十二月"
         },
         {
           "term": "happy",
@@ -83,7 +83,7 @@
         {
           "term": "Happy birthday!",
           "phonetic": "[ˈhæpɪ ˈbɜ:θdeɪ]",
-          "meaning": ""
+          "meaning": "un. 生日快乐"
         },
         {
           "term": "old",
@@ -93,7 +93,7 @@
         {
           "term": "How old ...?",
           "phonetic": "[haʊ əʊld]",
-          "meaning": ""
+          "meaning": "多大，年龄，岁数"
         },
         {
           "term": "party",
@@ -108,7 +108,7 @@
         {
           "term": "See you!",
           "phonetic": "[si: ju]",
-          "meaning": ""
+          "meaning": "[口语]再见!"
         },
         {
           "term": "first",
@@ -203,7 +203,7 @@
         {
           "term": "Have a good time!",
           "phonetic": "[hæv ə ɡud taɪm]",
-          "meaning": ""
+          "meaning": "na. 过得愉快；很愉快"
         },
         {
           "term": "there",
@@ -238,12 +238,12 @@
         {
           "term": "P.E.",
           "phonetic": "[ˌpɪˈi:]",
-          "meaning": ""
+          "meaning": "体育，体育课，体育教育"
         },
         {
           "term": "physical education",
           "phonetic": "[ˈfizikəl ˌedju:ˈkeiʃən]",
-          "meaning": ""
+          "meaning": "n. 〔体〕体育教学"
         },
         {
           "term": "music",
@@ -258,7 +258,7 @@
         {
           "term": "Chinese",
           "phonetic": "[tʃaɪˈni:z]",
-          "meaning": ""
+          "meaning": "n. 中文，汉语；中国人\nadj. 中国的，中国人的；中国话的"
         },
         {
           "term": "geography",
@@ -283,22 +283,22 @@
         {
           "term": "Monday",
           "phonetic": "[ˈmʌndeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期一"
         },
         {
           "term": "Friday",
           "phonetic": "[ˈfraɪdeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期五"
         },
         {
           "term": "Saturday",
           "phonetic": "[ˈsætədeɪ]",
-          "meaning": ""
+          "meaning": "星期六，周末"
         },
         {
           "term": "for sure",
           "phonetic": "[fɔ: ʃʊə]",
-          "meaning": ""
+          "meaning": "adv. 确实"
         },
         {
           "term": "free",
@@ -313,42 +313,42 @@
         {
           "term": "Tuesday",
           "phonetic": "[ˈtju:zdeɪ]",
-          "meaning": ""
+          "meaning": "星期二，周二"
         },
         {
           "term": "Wednesday",
           "phonetic": "[ˈwenzdeɪ]",
-          "meaning": ""
+          "meaning": "星期三，工作日"
         },
         {
           "term": "Thursday",
           "phonetic": "[ˈθɜ:zdeɪ]",
-          "meaning": ""
+          "meaning": "星期四，周四"
         },
         {
           "term": "Sunday",
           "phonetic": "[ˈsʌndeɪ]",
-          "meaning": ""
+          "meaning": "n. 星期日；礼拜日"
         },
         {
           "term": "A.M.",
           "phonetic": "[ˌeɪˈem]",
-          "meaning": ""
+          "meaning": "上午，早上"
         },
         {
           "term": "a.m.",
           "phonetic": "[ˌeɪˈem]",
-          "meaning": ""
+          "meaning": "上午，早上"
         },
         {
           "term": "P.M.",
           "phonetic": "[ˌpi:ˈem]",
-          "meaning": ""
+          "meaning": "下午，午后"
         },
         {
           "term": "p.m.",
           "phonetic": "[ˌpi:ˈem]",
-          "meaning": ""
+          "meaning": "下午，午后"
         },
         {
           "term": "say",
@@ -368,12 +368,12 @@
         {
           "term": "from ... to ...",
           "phonetic": "[frəm tə]",
-          "meaning": ""
+          "meaning": "从到；从什么到什么；起止时间"
         },
         {
           "term": "Mrs.",
           "phonetic": "[ˈmɪsɪz]",
-          "meaning": ""
+          "meaning": "n. 太太；夫人（用于已婚妇女姓名前的尊称）"
         },
         {
           "term": "finish",
@@ -428,7 +428,7 @@
         {
           "term": "play chess",
           "phonetic": "[pleɪ tʃes]",
-          "meaning": ""
+          "meaning": "下棋，对弈"
         },
         {
           "term": "speak",
@@ -438,7 +438,7 @@
         {
           "term": "speak English",
           "phonetic": "[spi:k ˈɪŋglɪʃ]",
-          "meaning": ""
+          "meaning": "说英语，用英语说话"
         },
         {
           "term": "join",
@@ -453,7 +453,7 @@
         {
           "term": "be good at ...",
           "phonetic": "[bi: ɡud æt]",
-          "meaning": ""
+          "meaning": "擅长，精通，有才能"
         },
         {
           "term": "tell",
@@ -488,12 +488,12 @@
         {
           "term": "talk to ...",
           "phonetic": "[tɔ:k tu:]",
-          "meaning": ""
+          "meaning": "na. 向…谈；〔口语〕申斥"
         },
         {
           "term": "kung fu",
           "phonetic": "[ˌkʌŋˈfu:]",
-          "meaning": ""
+          "meaning": "中国武术，功夫，武术技巧"
         },
         {
           "term": "drum",
@@ -513,7 +513,7 @@
         {
           "term": "play the piano",
           "phonetic": "[pleɪ ðə pɪˈænəʊ]",
-          "meaning": ""
+          "meaning": "弹钢琴，演奏钢琴"
         },
         {
           "term": "violin",
@@ -523,7 +523,7 @@
         {
           "term": "play the violin",
           "phonetic": "[pleɪ ðə ˌvaɪəˈlɪn]",
-          "meaning": ""
+          "meaning": "拉小提琴，演奏小提琴"
         },
         {
           "term": "also",
@@ -543,7 +543,7 @@
         {
           "term": "be good with ...",
           "phonetic": "[bi: ɡud wɪð]",
-          "meaning": ""
+          "meaning": "擅长；善于和……相处；和……相处的很好"
         },
         {
           "term": "make",
@@ -553,7 +553,7 @@
         {
           "term": "make friends",
           "phonetic": "[meɪk frendz]",
-          "meaning": ""
+          "meaning": "交朋友；交友；结交朋友"
         },
         {
           "term": "today",
@@ -568,7 +568,7 @@
         {
           "term": "help sb. with sth.",
           "phonetic": "[help ˈsʌmbədɪ wɪð ˈsʌmθɪŋ]",
-          "meaning": ""
+          "meaning": "v. 帮助"
         },
         {
           "term": "center",
@@ -588,7 +588,7 @@
         {
           "term": "on the weekend",
           "phonetic": "[ɒn ðə ˈwi:kend]",
-          "meaning": ""
+          "meaning": "周末，假日，休息日"
         },
         {
           "term": "teach",
@@ -603,17 +603,17 @@
         {
           "term": "Lisa",
           "phonetic": "[ˈli:zə]",
-          "meaning": ""
+          "meaning": "n. 丽莎（女子名）"
         },
         {
           "term": "Jill",
           "phonetic": "[dʒɪl]",
-          "meaning": ""
+          "meaning": "n. 少女；情人"
         },
         {
           "term": "Peter",
           "phonetic": "[ˈpi:tə]",
-          "meaning": ""
+          "meaning": "n. 麻醉品；保险箱\nvi. 使…精疲力竭\nvt. 逐渐消失；耗尽\nn. 彼得(男子名)"
         }
       ]
     },
@@ -628,7 +628,7 @@
         {
           "term": "get up",
           "phonetic": "[ɡet ʌp]",
-          "meaning": ""
+          "meaning": "na. 起床；起身；站起来；叫…起床"
         },
         {
           "term": "dress",
@@ -638,7 +638,7 @@
         {
           "term": "get dressed",
           "phonetic": "[ɡet drest]",
-          "meaning": ""
+          "meaning": "v. 穿衣服"
         },
         {
           "term": "brush",
@@ -658,7 +658,7 @@
         {
           "term": "take a shower",
           "phonetic": "[teɪk ə ˈʃaʊə]",
-          "meaning": ""
+          "meaning": "v. 洗个淋浴"
         },
         {
           "term": "usually",
@@ -713,7 +713,7 @@
         {
           "term": "o'clock",
           "phonetic": "[əˈklɒk]",
-          "meaning": ""
+          "meaning": "abbr. …点钟（等于of the clock）"
         },
         {
           "term": "night",
@@ -733,7 +733,7 @@
         {
           "term": "on weekends",
           "phonetic": "[ɒn ˈwi:kendz]",
-          "meaning": ""
+          "meaning": "在周末；每逢周末；每周末"
         },
         {
           "term": "best",
@@ -768,12 +768,12 @@
         {
           "term": "do homework",
           "phonetic": "[du: ˈhəʊmwɜ:k]",
-          "meaning": ""
+          "meaning": "做作业，完成作业"
         },
         {
           "term": "do one's homework",
           "phonetic": "[du: ˈwʌnz ˈhəʊmwɜ:k]",
-          "meaning": ""
+          "meaning": "na. 做功课"
         },
         {
           "term": "run",
@@ -793,7 +793,7 @@
         {
           "term": "take a walk",
           "phonetic": "[teɪk ə wɔ:k]",
-          "meaning": ""
+          "meaning": "na. 散步"
         },
         {
           "term": "quickly",
@@ -808,7 +808,7 @@
         {
           "term": "either ... or ...",
           "phonetic": "[ˈaɪðə ɔ:]",
-          "meaning": ""
+          "meaning": "n. (自动控制)“异”；按位加；二者择一\nadj. 二者择一的"
         },
         {
           "term": "lot",
@@ -818,7 +818,7 @@
         {
           "term": "lots of",
           "phonetic": "[lɒts əv]",
-          "meaning": ""
+          "meaning": "adj. 许多；很多"
         },
         {
           "term": "sometimes",
@@ -888,7 +888,7 @@
         {
           "term": "ride a bike",
           "phonetic": "[raɪd ə baɪk]",
-          "meaning": ""
+          "meaning": "骑自行车，骑车"
         },
         {
           "term": "sixty",
@@ -948,7 +948,7 @@
         {
           "term": "every day",
           "phonetic": "[ˈevrɪ deɪ]",
-          "meaning": ""
+          "meaning": "na. 每日"
         },
         {
           "term": "by",
@@ -958,7 +958,7 @@
         {
           "term": "by bike",
           "phonetic": "[baɪ baɪk]",
-          "meaning": ""
+          "meaning": "骑自行车，步行，骑行"
         },
         {
           "term": "drive",
@@ -983,7 +983,7 @@
         {
           "term": "think of",
           "phonetic": "[θɪŋk ɒv]",
-          "meaning": ""
+          "meaning": "na. 想起"
         },
         {
           "term": "cross",
@@ -1068,7 +1068,7 @@
         {
           "term": "come true",
           "phonetic": "[kʌm tru:]",
-          "meaning": ""
+          "meaning": "na. (预言等)成事实；实现；(作物)不变种地发芽生长"
         },
         {
           "term": "Dave",
@@ -1093,7 +1093,7 @@
         {
           "term": "on time",
           "phonetic": "[ɒn taɪm]",
-          "meaning": ""
+          "meaning": "na. 按时；及时"
         },
         {
           "term": "be on time",
@@ -1123,7 +1123,7 @@
         {
           "term": "listen to ...",
           "phonetic": "[ˈlɪsn tu:]",
-          "meaning": ""
+          "meaning": "v. 听"
         },
         {
           "term": "fight",
@@ -1173,7 +1173,7 @@
         {
           "term": "go out",
           "phonetic": "[ɡəʊ aʊt]",
-          "meaning": ""
+          "meaning": "出去，外出，熄灭"
         },
         {
           "term": "practice",
@@ -1188,7 +1188,7 @@
         {
           "term": "do the dishes",
           "phonetic": "[du: ðə ˈdɪʃɪz]",
-          "meaning": ""
+          "meaning": "na. 洗碗碟"
         },
         {
           "term": "before",
@@ -1198,7 +1198,7 @@
         {
           "term": "make one's bed",
           "phonetic": "[meɪk wʌnz bed]",
-          "meaning": ""
+          "meaning": "na. 自作自受"
         },
         {
           "term": "dirty",
@@ -1253,7 +1253,7 @@
         {
           "term": "be strict with sb.",
           "phonetic": "[bi: strɪkt wɪð ˈsʌmbədɪ]",
-          "meaning": ""
+          "meaning": "对……严格要求；对…要求严格；对某人要求严格"
         },
         {
           "term": "remember",
@@ -1308,7 +1308,7 @@
         {
           "term": "New York",
           "phonetic": "[ˈnju: ˈjɔ:k]",
-          "meaning": ""
+          "meaning": "纽约，美国城市，国际金融中心"
         }
       ]
     },
@@ -1388,12 +1388,12 @@
         {
           "term": "kind of",
           "phonetic": "[kaɪnd əv]",
-          "meaning": ""
+          "meaning": "na. 有点儿；有几分"
         },
         {
           "term": "Australia",
           "phonetic": "[ɒsˈtreɪljə]",
-          "meaning": ""
+          "meaning": "n. 澳大利亚，澳洲"
         },
         {
           "term": "south",
@@ -1403,12 +1403,12 @@
         {
           "term": "Africa",
           "phonetic": "[ˈæfrɪkə]",
-          "meaning": ""
+          "meaning": "n. 非洲"
         },
         {
           "term": "South Africa",
           "phonetic": "[saʊθ ˈæfrɪkə]",
-          "meaning": ""
+          "meaning": "n. 【国】南非；位于非洲南部"
         },
         {
           "term": "pet",
@@ -1423,7 +1423,7 @@
         {
           "term": "cat",
           "phonetic": "[kæt]",
-          "meaning": ""
+          "meaning": "猫，家猫"
         },
         {
           "term": "sleep",
@@ -1463,7 +1463,7 @@
         {
           "term": "get lost",
           "phonetic": "[ɡet lɔ:st]",
-          "meaning": ""
+          "meaning": "int. 〈口〉滚开；别烦我\nv. 迷路；迷失；陷入…而忽略了…"
         },
         {
           "term": "place",
@@ -1483,7 +1483,7 @@
         {
           "term": "be in danger",
           "phonetic": "[bi: ɪn ˈdeɪndʒə]",
-          "meaning": ""
+          "meaning": "处于危险之中；处于危险中；处于危险当中"
         },
         {
           "term": "be in great danger",
@@ -1503,7 +1503,7 @@
         {
           "term": "cut down",
           "phonetic": "[kʌt daʊn]",
-          "meaning": ""
+          "meaning": "na. 砍倒；削减；减价；夺去…活动力"
         },
         {
           "term": "tree",
@@ -1533,7 +1533,7 @@
         {
           "term": "be made of",
           "phonetic": "[bɪ meɪd ɒv]",
-          "meaning": ""
+          "meaning": "na. …制的"
         },
         {
           "term": "Julie",
@@ -1548,12 +1548,12 @@
         {
           "term": "Thailand",
           "phonetic": "[ˈtaɪlænd]",
-          "meaning": ""
+          "meaning": "泰国,东南亚国家"
         },
         {
           "term": "Thai",
           "phonetic": "[taɪ]",
-          "meaning": ""
+          "meaning": "n. 泰国人；泰国语\nadj. 泰国的；泰国人的"
         }
       ]
     },
@@ -1578,7 +1578,7 @@
         {
           "term": "soup",
           "phonetic": "[su:p]",
-          "meaning": ""
+          "meaning": "n. 汤，羹；马力\nvt. 加速；增加马力"
         },
         {
           "term": "make soup",
@@ -1598,7 +1598,7 @@
         {
           "term": "go to the movies",
           "phonetic": "[ɡəʊ tu: ðə ˈmu:vɪz]",
-          "meaning": ""
+          "meaning": "na. 去看电影"
         },
         {
           "term": "just",
@@ -1608,7 +1608,7 @@
         {
           "term": "eat out",
           "phonetic": "[i:t aʊt]",
-          "meaning": ""
+          "meaning": "v. 出去吃；在外面吃饭"
         },
         {
           "term": "house",
@@ -1678,27 +1678,27 @@
         {
           "term": "the United States",
           "phonetic": "[ðə juˈnaɪtɪd steɪts]",
-          "meaning": ""
+          "meaning": "na. 美利坚合众国"
         },
         {
           "term": "the United States of America",
           "phonetic": "[ðə juˈnaɪtɪd ɒv əˈmerɪkə]",
-          "meaning": ""
+          "meaning": "na. 美利坚合众国"
         },
         {
           "term": "the US",
           "phonetic": "[ðə ju: es]",
-          "meaning": ""
+          "meaning": "美国（the United States of America）"
         },
         {
           "term": "the USA",
           "phonetic": "[ðə ˌju:esˈeɪ]",
-          "meaning": ""
+          "meaning": "美国，美利坚合众国"
         },
         {
           "term": "American",
           "phonetic": "[əˈmerɪkən]",
-          "meaning": ""
+          "meaning": "美国，美国人"
         },
         {
           "term": "dragon",
@@ -1708,7 +1708,7 @@
         {
           "term": "Dragon Boat Festival",
           "phonetic": "[ˈdræɡən bəʊt ˈfestəvəl]",
-          "meaning": ""
+          "meaning": "端午节；龙舟节；端午节英语作文"
         },
         {
           "term": "any",
@@ -1823,7 +1823,7 @@
         {
           "term": "take a message",
           "phonetic": "[teɪk ə ˈmesɪdʒ]",
-          "meaning": ""
+          "meaning": "v. 传话"
         },
         {
           "term": "him",
@@ -1843,12 +1843,12 @@
         {
           "term": "call back",
           "phonetic": "[kɔ:l bæk]",
-          "meaning": ""
+          "meaning": "na. 取消；喊回；回一个电话；再打一个电话来"
         },
         {
           "term": "call sb. back",
           "phonetic": "[kɔ:l ˈsʌmbədɪ bæk]",
-          "meaning": ""
+          "meaning": "na. 取消；喊回；回一个电话；再打一个电话来"
         },
         {
           "term": "problem",
@@ -1888,7 +1888,7 @@
         {
           "term": "Canada",
           "phonetic": "[ˈkænədə]",
-          "meaning": ""
+          "meaning": "加拿大，北美洲国家"
         },
         {
           "term": "summer",
@@ -1928,7 +1928,7 @@
         {
           "term": "Europe",
           "phonetic": "[ˈjʊərəp]",
-          "meaning": ""
+          "meaning": "n. 欧洲"
         },
         {
           "term": "mountain",
@@ -1958,7 +1958,7 @@
         {
           "term": "Russian",
           "phonetic": "[ˈrʌʃən]",
-          "meaning": ""
+          "meaning": "n. 俄语；俄国人\nadj. 俄国的；俄语的"
         },
         {
           "term": "snowman",
@@ -1978,22 +1978,22 @@
         {
           "term": "Jeff",
           "phonetic": "[dʒef]",
-          "meaning": ""
+          "meaning": "n. 杰夫（男子名，等于Jeffrey）"
         },
         {
           "term": "Moscow",
           "phonetic": "[ˈmɒskəʊ]",
-          "meaning": ""
+          "meaning": "莫斯科，俄罗斯首都，政治中心"
         },
         {
           "term": "Toronto",
           "phonetic": "[təˈrɒntəʊ]",
-          "meaning": ""
+          "meaning": "多伦多，加拿大城市，安大略省省会"
         },
         {
           "term": "Boston",
           "phonetic": "[ˈbɒstən]",
-          "meaning": ""
+          "meaning": "n. 波士顿（美国城市）"
         }
       ]
     },
@@ -2003,7 +2003,7 @@
         {
           "term": "post",
           "phonetic": "[pəʊst]",
-          "meaning": ""
+          "meaning": "n. 岗位；邮件；标杆\nvt. 张贴；公布；邮递；布置\nvi. 快速行进"
         },
         {
           "term": "office",
@@ -2013,7 +2013,7 @@
         {
           "term": "post office",
           "phonetic": "[pəʊst ˈɒfɪs]",
-          "meaning": ""
+          "meaning": "邮局，邮政服务"
         },
         {
           "term": "police",
@@ -2023,7 +2023,7 @@
         {
           "term": "police station",
           "phonetic": "[pəˈli:s ˈsteɪʃən]",
-          "meaning": ""
+          "meaning": "n. 警察局；派出所"
         },
         {
           "term": "hotel",
@@ -2058,7 +2058,7 @@
         {
           "term": "pay phone",
           "phonetic": "[peɪ fəʊn]",
-          "meaning": ""
+          "meaning": "na. 公用自动收费电话亭"
         },
         {
           "term": "near",
@@ -2073,7 +2073,7 @@
         {
           "term": "across from",
           "phonetic": "[əˈkrɒs frɒm]",
-          "meaning": ""
+          "meaning": "对面，对面位置，对面方向"
         },
         {
           "term": "front",
@@ -2083,7 +2083,7 @@
         {
           "term": "in front of",
           "phonetic": "[ɪn frʌnt ɒv]",
-          "meaning": ""
+          "meaning": "na. 在…的前面"
         },
         {
           "term": "behind",
@@ -2113,7 +2113,7 @@
         {
           "term": "go along",
           "phonetic": "[ɡəʊ əˈlɒŋ]",
-          "meaning": ""
+          "meaning": "na. 前进"
         },
         {
           "term": "go along the street",
@@ -2138,7 +2138,7 @@
         {
           "term": "turn right",
           "phonetic": "[tɜ:n raɪt]",
-          "meaning": ""
+          "meaning": "向右转，右转"
         },
         {
           "term": "crossing",
